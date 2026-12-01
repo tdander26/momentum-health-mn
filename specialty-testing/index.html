@@ -381,7 +381,7 @@
     .chip:hover { border-color: var(--gold); }
     .chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--white); }
     .lib-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; align-items: start; }
-    .test { background: var(--paper); border: 1px solid var(--border); border-top: 3px solid var(--gold); border-radius: 12px; transition: border-color 0.2s; }
+    .test { scroll-margin-top: 96px; background: var(--paper); border: 1px solid var(--border); border-top: 3px solid var(--gold); border-radius: 12px; transition: border-color 0.2s; }
     .test:hover, .test[open] { border-color: rgba(160,120,48,0.8); }
     .test[hidden] { display: none; }
     .test summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 44px 1fr auto; gap: 14px; align-items: start; padding: 24px; position: relative; }
@@ -525,7 +525,7 @@
       <button type="button" class="chip" data-filter="environment" aria-pressed="false">Immune &amp; Environment</button>
     </div>
     <div class="lib-grid">
-      <details class="test" data-cat="foundation">
+      <details class="test" id="blood-work" data-cat="foundation">
         <summary>
           <span class="test-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-test-tubes"/></svg></span>
           <span class="test-head">
@@ -541,7 +541,7 @@
           <a class="test-link" href="/blood-work-analysis/">See how we read blood work &rarr;</a>
         </div>
       </details>
-      <details class="test" data-cat="gut">
+      <details class="test" id="celiac" data-cat="gut">
         <summary>
           <span class="test-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-wheat"/></svg></span>
           <span class="test-head">
@@ -557,7 +557,7 @@
           <a class="test-link" href="/specialty-testing/celiac-disease/">Take the step-by-step celiac guide &rarr;</a>
         </div>
       </details>
-      <details class="test" data-cat="gut">
+      <details class="test" id="gut" data-cat="gut">
         <summary>
           <span class="test-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-test-tube-diagonal"/></svg></span>
           <span class="test-head">
@@ -573,7 +573,7 @@
           <a class="test-link" href="#schedule">Ask if this test fits you &rarr;</a>
         </div>
       </details>
-      <details class="test" data-cat="heart">
+      <details class="test" id="cholesterol" data-cat="heart">
         <summary>
           <span class="test-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-heart-pulse"/></svg></span>
           <span class="test-head">
@@ -589,7 +589,7 @@
           <a class="test-link" href="/cholesterol-markers/">Read the cholesterol markers guide &rarr;</a>
         </div>
       </details>
-      <details class="test" data-cat="hormones">
+      <details class="test" id="thyroid" data-cat="hormones">
         <summary>
           <span class="test-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-thyroid"/></svg></span>
           <span class="test-head">
@@ -605,7 +605,7 @@
           <a class="test-link" href="/thyroid/">Learn about thyroid care &rarr;</a>
         </div>
       </details>
-      <details class="test" data-cat="hormones">
+      <details class="test" id="menopause" data-cat="hormones">
         <summary>
           <span class="test-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-calendar-heart"/></svg></span>
           <span class="test-head">
@@ -621,7 +621,7 @@
           <a class="test-link" href="/specialty-testing/menopause-labs/">See menopause labs stage by stage &rarr;</a>
         </div>
       </details>
-      <details class="test" data-cat="hormones">
+      <details class="test" id="dutch" data-cat="hormones">
         <summary>
           <span class="test-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-flask-conical"/></svg></span>
           <span class="test-head">
@@ -637,7 +637,7 @@
           <a class="test-link" href="#schedule">Ask if this test fits you &rarr;</a>
         </div>
       </details>
-      <details class="test" data-cat="environment">
+      <details class="test" id="mold" data-cat="environment">
         <summary>
           <span class="test-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-house"/></svg></span>
           <span class="test-head">
@@ -653,7 +653,7 @@
           <a class="test-link" href="#schedule">Ask if this test fits you &rarr;</a>
         </div>
       </details>
-      <details class="test" data-cat="environment">
+      <details class="test" id="histamine" data-cat="environment">
         <summary>
           <span class="test-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-flower-2"/></svg></span>
           <span class="test-head">
@@ -937,6 +937,8 @@
     bar.querySelectorAll('.chip').forEach(function (c) { c.setAttribute('aria-pressed', c === b ? 'true' : 'false'); });
     cards.forEach(function (c) { c.hidden = !(f === 'all' || c.dataset.cat === f || c.dataset.cat === 'foundation'); });
   });
+  function openHash() { var t = location.hash && document.getElementById(location.hash.slice(1)); if (t && t.classList.contains('test')) { t.open = true; t.scrollIntoView({ block: 'center' }); } }
+  window.addEventListener('hashchange', openHash); openHash();
   cards.forEach(function (c) { c.addEventListener('toggle', function () { if (c.open && window.gtag) gtag('event', 'test_card_open', { test: c.querySelector('.test-name').textContent }); }); });
 })();
 </script>
