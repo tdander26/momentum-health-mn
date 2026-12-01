@@ -4,8 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Specialty Testing &amp; Labs in Elk River, MN | Momentum Health</title>
-  <meta name="description" content="Comprehensive blood work is our starting point. When it points somewhere specific, we add gut, mold, histamine, or DUTCH hormone testing in Elk River, MN." />
+  <meta name="description" content="Every specialty test we offer in Elk River, MN: comprehensive blood work, celiac, gut, thyroid, cholesterol markers, menopause labs, DUTCH hormones, mold and histamine." />
   <link rel="canonical" href="https://momentumhealthwellnessmn.com/specialty-testing/" />
+  <meta name="keywords" content="lab tests, blood test, specialty testing, celiac, gluten, gut test, stool test, SIBO, thyroid panel, cholesterol, ApoB, menopause, perimenopause, DUTCH, hormone test, mold, mycotoxin, histamine, MCAS" />
 
   <link rel="icon" href="/favicon.ico" sizes="32x32" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -14,12 +15,12 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://momentumhealthwellnessmn.com/specialty-testing/" />
   <meta property="og:title" content="Specialty Testing &amp; Labs in Elk River, MN" />
-  <meta property="og:description" content="When your blood work points somewhere specific, we add targeted testing: gut, mold, histamine, or DUTCH hormone panels. Elk River, MN." />
+  <meta property="og:description" content="Every test we offer, in one place: blood work, celiac, gut, thyroid, cholesterol, menopause labs, DUTCH hormones, mold and histamine. Elk River, MN." />
   <meta property="og:image" content="https://momentumhealthwellnessmn.com/images/og-image.png" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Specialty Testing &amp; Labs in Elk River, MN" />
-  <meta name="twitter:description" content="When your blood work points somewhere specific, we add targeted testing: gut, mold, histamine, or DUTCH hormone panels. Elk River, MN." />
+  <meta name="twitter:description" content="Every test we offer, in one place: blood work, celiac, gut, thyroid, cholesterol, menopause labs, DUTCH hormones, mold and histamine. Elk River, MN." />
   <meta name="twitter:image" content="https://momentumhealthwellnessmn.com/images/og-image.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -372,6 +373,42 @@
         border-right: none;
       }
     }
+
+    /* ─── TEST LIBRARY ─── */
+    .lib { max-width: 1140px; margin: 0 auto; }
+    .lib-filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: -24px 0 32px; }
+    .chip { font: inherit; font-size: 0.88rem; font-weight: 600; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--border-gold); background: var(--paper); color: var(--ink); cursor: pointer; transition: all 0.2s; }
+    .chip:hover { border-color: var(--gold); }
+    .chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--white); }
+    .lib-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; align-items: start; }
+    .test { scroll-margin-top: 96px; background: var(--paper); border: 1px solid var(--border); border-top: 3px solid var(--gold); border-radius: 12px; transition: border-color 0.2s; }
+    .test:hover, .test[open] { border-color: rgba(160,120,48,0.8); }
+    .test[hidden] { display: none; }
+    .test summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 44px 1fr auto; gap: 14px; align-items: start; padding: 24px; position: relative; }
+    .test summary::-webkit-details-marker { display: none; }
+    .test summary:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; border-radius: 12px; }
+    .test-icon { width: 44px; height: 44px; border-radius: 12px; background: var(--cream-3); color: var(--gold-deep); display: inline-flex; align-items: center; justify-content: center; }
+    .test-icon .icon { width: 22px; height: 22px; }
+    .test-head { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+    .test-cat { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold-text); }
+    .test-name { font-family: 'Playfair Display', serif; font-size: 1.2rem; font-weight: 700; line-height: 1.25; color: var(--ink); }
+    .test-short { font-size: 0.92rem; color: var(--muted); line-height: 1.55; }
+    .test-badge { position: absolute; top: -12px; right: 16px; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; background: var(--ink); color: var(--white); padding: 2px 10px; border-radius: 999px; }
+    .test-chev { width: 10px; height: 10px; border-right: 2px solid var(--gold-deep); border-bottom: 2px solid var(--gold-deep); transform: rotate(45deg); margin-top: 18px; transition: transform 0.2s; }
+    .test[open] .test-chev { transform: rotate(-135deg); margin-top: 22px; }
+    .test-body { padding: 0 24px 24px; border-top: 1px dashed var(--border); margin: 0 24px; padding: 16px 0 24px; display: flex; flex-direction: column; gap: 10px; }
+    .test-body p { font-size: 0.95rem; color: var(--body); line-height: 1.65; }
+    .test-body strong { color: var(--ink); }
+    .test-link { align-self: flex-start; margin-top: 4px; font-weight: 700; color: var(--gold-text); text-decoration: underline; text-underline-offset: 3px; }
+    .test-link:hover { color: var(--gold-deep); }
+    @media (max-width: 1000px) { .lib-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 640px) {
+      .lib-grid { grid-template-columns: 1fr; gap: 16px; }
+      .lib-filters { flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start; margin: -24px -24px 24px; padding: 4px 24px; scrollbar-width: none; }
+      .chip { flex-shrink: 0; }
+      .test summary { padding: 20px; }
+      .test-body { margin: 0 20px; }
+    }
   </style>
   <link rel="stylesheet" href="/assets/icons.css" />
   <link rel="stylesheet" href="/assets/site.css?v=20261201a" />
@@ -433,11 +470,11 @@
       Comprehensive blood work is always where we start. It covers the major systems in one draw and finds the answer for most people. But sometimes it points somewhere specific: the gut, hormones, a mold exposure, a histamine reaction. That's when we add a targeted test instead of guessing, based on your picture, never sold as a bundle.
     </p>
     <div class="hero-ctas">
-      <a href="#schedule" class="btn btn-gold">Ask About Testing</a>
-      <a href="sms:+17637609176&body=I'd like to ask about specialty testing." class="btn btn-outline">Text Us Instead</a>
+      <a href="#tests" class="btn btn-gold">See Every Test</a>
+      <a href="#schedule" class="btn btn-outline">Ask About Testing</a>
     </div>
     <div class="hero-trust">
-      <span>Gut, mold, histamine, hormones</span>
+      <span>Gut, celiac, hormones, heart, mold</span>
       <span>Ordered based on your picture</span>
       <span>Reviewed with you</span>
       <span>Elk River, MN</span>
@@ -472,45 +509,167 @@
   </div>
 </section>
 
-<!-- ─── THE FOUR TESTS ─── -->
-<section class="approach">
-  <div class="container">
+<!-- ─── TEST LIBRARY ─── -->
+<section class="approach" id="tests">
+  <div class="lib">
     <div class="section-header">
       <span class="section-label">What We Can Test For</span>
-      <h2 class="section-heading">Four Panels We Use Most</h2>
-      <p>Each one gets ordered for a reason. Here's what it actually looks at, and who it tends to help.</p>
+      <h2 class="section-heading">Every Test We Offer</h2>
+      <p>Tap a test to see what it looks at and who it tends to help. Tests marked Full guide have their own page with details and prices.</p>
     </div>
-    <div class="why-grid">
-      <div class="why-item">
-        <div class="why-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-test-tube-diagonal"/></svg></div>
-        <div>
-          <div class="why-title">Gut Testing (Stool &amp; Breath)</div>
-          <div class="why-desc">Stool and breath testing. We look at your gut microbiome, check for infections, assess digestive function, and screen for bacterial overgrowth (SIBO). Worth considering for bloating, irregular bowel movements, food sensitivities, or digestive discomfort that won't quit.</div>
-        </div>
-      </div>
-      <div class="why-item">
-        <div class="why-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-house"/></svg></div>
-        <div>
-          <div class="why-title">Mold &amp; Mycotoxin Testing</div>
-          <div class="why-desc">A urine test that screens for toxic mold exposure. Worth considering for unexplained fatigue, brain fog, or sinus issues. Same if symptoms got worse after a move or a water leak.</div>
-        </div>
-      </div>
-      <div class="why-item">
-        <div class="why-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-flower-2"/></svg></div>
-        <div>
-          <div class="why-title">Histamine &amp; Mast Cell Testing</div>
-          <div class="why-desc">Testing for histamine intolerance and Mast Cell Activation Syndrome, also called MCAS. Worth considering for flushing, hives, headaches, a racing heart, or allergic-type reactions.</div>
-        </div>
-      </div>
-      <div class="why-item">
-        <div class="why-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-flask-conical"/></svg></div>
-        <div>
-          <div class="why-title">DUTCH Hormone Testing</div>
-          <div class="why-desc">A comprehensive dried urine test that maps hormone levels, cortisol patterns, and hormone metabolism. Worth considering for fatigue, weight gain, mood swings, sleep issues, or a suspected hormonal imbalance.</div>
-        </div>
-      </div>
+    <div class="lib-filters" role="group" aria-label="Filter tests" hidden>
+      <button type="button" class="chip" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" class="chip" data-filter="gut" aria-pressed="false">Gut &amp; Digestion</button>
+      <button type="button" class="chip" data-filter="hormones" aria-pressed="false">Hormones</button>
+      <button type="button" class="chip" data-filter="heart" aria-pressed="false">Heart &amp; Metabolism</button>
+      <button type="button" class="chip" data-filter="environment" aria-pressed="false">Immune &amp; Environment</button>
     </div>
-    <p style="text-align:center; margin-top:32px; color:var(--muted);">Wondering about gluten? See our <a href="/specialty-testing/celiac-disease/" style="color:var(--gold-text); font-weight:600;">celiac disease testing pathway</a> for which blood test you need and what it costs.</p>
+    <div class="lib-grid">
+      <details class="test" id="blood-work" data-cat="foundation">
+        <summary>
+          <span class="test-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-test-tubes"/></svg></span>
+          <span class="test-head">
+            <span class="test-cat">Where Everyone Starts</span>
+            <h3 class="test-name">Comprehensive Blood Work</h3>
+            <span class="test-short">Over 60 markers in one draw. The starting point for every new patient.</span>
+          </span>
+          <span class="test-badge">Full guide</span><span class="test-chev" aria-hidden="true"></span>
+        </summary>
+        <div class="test-body">
+          <p><strong>What it looks at.</strong> Thyroid, blood sugar, iron, inflammation, liver, kidney, cholesterol, vitamins and more, read against functional ranges rather than just "normal".</p>
+          <p><strong>Worth considering for.</strong> Anyone who feels off and has been told their labs look fine. Most answers start here.</p>
+          <a class="test-link" href="/blood-work-analysis/">See how we read blood work &rarr;</a>
+        </div>
+      </details>
+      <details class="test" id="celiac" data-cat="gut">
+        <summary>
+          <span class="test-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-wheat"/></svg></span>
+          <span class="test-head">
+            <span class="test-cat">Gut &amp; Digestion</span>
+            <h3 class="test-name">Celiac Disease Testing</h3>
+            <span class="test-short">Which celiac blood test you need, what it costs, and what your result means.</span>
+          </span>
+          <span class="test-badge">Full guide</span><span class="test-chev" aria-hidden="true"></span>
+        </summary>
+        <div class="test-body">
+          <p><strong>What it looks at.</strong> Celiac antibodies (tTG IgA, total IgA, DGP, EMA), or HLA DQ2/DQ8 genetics if you are already gluten-free.</p>
+          <p><strong>Worth considering for.</strong> Bloating, diarrhea, anemia, fatigue, or symptoms that seem worse after gluten. Also a family history of celiac.</p>
+          <a class="test-link" href="/specialty-testing/celiac-disease/">Take the step-by-step celiac guide &rarr;</a>
+        </div>
+      </details>
+      <details class="test" id="gut" data-cat="gut">
+        <summary>
+          <span class="test-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-test-tube-diagonal"/></svg></span>
+          <span class="test-head">
+            <span class="test-cat">Gut &amp; Digestion</span>
+            <h3 class="test-name">Gut Testing (Stool &amp; Breath)</h3>
+            <span class="test-short">Microbiome, infections, digestion and SIBO.</span>
+          </span>
+          <span class="test-chev" aria-hidden="true"></span>
+        </summary>
+        <div class="test-body">
+          <p><strong>What it looks at.</strong> Your gut microbiome, infections and parasites, digestive function, and bacterial overgrowth (SIBO) on a breath test.</p>
+          <p><strong>Worth considering for.</strong> Bloating, irregular bowel movements, food sensitivities, or digestive discomfort that won't quit.</p>
+          <a class="test-link" href="#schedule">Ask if this test fits you &rarr;</a>
+        </div>
+      </details>
+      <details class="test" id="cholesterol" data-cat="heart">
+        <summary>
+          <span class="test-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-heart-pulse"/></svg></span>
+          <span class="test-head">
+            <span class="test-cat">Heart &amp; Metabolism</span>
+            <h3 class="test-name">Cholesterol Markers</h3>
+            <span class="test-short">ApoB, Lp(a) and the NMR particle test, in plain language.</span>
+          </span>
+          <span class="test-badge">Full guide</span><span class="test-chev" aria-hidden="true"></span>
+        </summary>
+        <div class="test-body">
+          <p><strong>What it looks at.</strong> Beyond the standard lipid panel: ApoB, ApoA-1, Lp(a), and particle number and size.</p>
+          <p><strong>Worth considering for.</strong> A family history of heart disease, "borderline" cholesterol, or wanting a clearer picture than LDL alone.</p>
+          <a class="test-link" href="/cholesterol-markers/">Read the cholesterol markers guide &rarr;</a>
+        </div>
+      </details>
+      <details class="test" id="thyroid" data-cat="hormones">
+        <summary>
+          <span class="test-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-thyroid"/></svg></span>
+          <span class="test-head">
+            <span class="test-cat">Hormones</span>
+            <h3 class="test-name">Full Thyroid Panel</h3>
+            <span class="test-short">TSH plus Free T4, Free T3, Reverse T3 and antibodies.</span>
+          </span>
+          <span class="test-badge">Full guide</span><span class="test-chev" aria-hidden="true"></span>
+        </summary>
+        <div class="test-body">
+          <p><strong>What it looks at.</strong> The full thyroid picture, not just TSH: Free T4, Free T3, Reverse T3, and TPO and thyroglobulin antibodies for Hashimoto's.</p>
+          <p><strong>Worth considering for.</strong> Fatigue, weight gain, feeling cold, hair loss, or "normal" thyroid labs that don't match how you feel.</p>
+          <a class="test-link" href="/thyroid/">Learn about thyroid care &rarr;</a>
+        </div>
+      </details>
+      <details class="test" id="menopause" data-cat="hormones">
+        <summary>
+          <span class="test-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-calendar-heart"/></svg></span>
+          <span class="test-head">
+            <span class="test-cat">Hormones</span>
+            <h3 class="test-name">Perimenopause &amp; Menopause Labs</h3>
+            <span class="test-short">How FSH, estradiol, AMH and LH change, stage by stage.</span>
+          </span>
+          <span class="test-badge">Full guide</span><span class="test-chev" aria-hidden="true"></span>
+        </summary>
+        <div class="test-body">
+          <p><strong>What it looks at.</strong> FSH, estradiol, AMH and LH, where typical patterns fall at each stage, and what can throw the results off.</p>
+          <p><strong>Worth considering for.</strong> Irregular cycles, hot flashes, sleep changes, mood swings, or weight changes in your 40s and 50s.</p>
+          <a class="test-link" href="/specialty-testing/menopause-labs/">See menopause labs stage by stage &rarr;</a>
+        </div>
+      </details>
+      <details class="test" id="dutch" data-cat="hormones">
+        <summary>
+          <span class="test-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-flask-conical"/></svg></span>
+          <span class="test-head">
+            <span class="test-cat">Hormones</span>
+            <h3 class="test-name">DUTCH Hormone Testing</h3>
+            <span class="test-short">A dried urine test that maps hormones and cortisol across the day.</span>
+          </span>
+          <span class="test-chev" aria-hidden="true"></span>
+        </summary>
+        <div class="test-body">
+          <p><strong>What it looks at.</strong> Hormone levels, cortisol patterns through the day, and how your body breaks hormones down.</p>
+          <p><strong>Worth considering for.</strong> Fatigue, weight gain, mood swings, sleep issues, or a suspected hormone imbalance.</p>
+          <a class="test-link" href="#schedule">Ask if this test fits you &rarr;</a>
+        </div>
+      </details>
+      <details class="test" id="mold" data-cat="environment">
+        <summary>
+          <span class="test-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-house"/></svg></span>
+          <span class="test-head">
+            <span class="test-cat">Immune &amp; Environment</span>
+            <h3 class="test-name">Mold &amp; Mycotoxin Testing</h3>
+            <span class="test-short">A urine screen for toxic mold exposure.</span>
+          </span>
+          <span class="test-chev" aria-hidden="true"></span>
+        </summary>
+        <div class="test-body">
+          <p><strong>What it looks at.</strong> Mycotoxins from toxic mold, measured in urine.</p>
+          <p><strong>Worth considering for.</strong> Unexplained fatigue, brain fog, or sinus issues, especially if symptoms got worse after a move or a water leak.</p>
+          <a class="test-link" href="#schedule">Ask if this test fits you &rarr;</a>
+        </div>
+      </details>
+      <details class="test" id="histamine" data-cat="environment">
+        <summary>
+          <span class="test-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-flower-2"/></svg></span>
+          <span class="test-head">
+            <span class="test-cat">Immune &amp; Environment</span>
+            <h3 class="test-name">Histamine &amp; Mast Cell Testing</h3>
+            <span class="test-short">Testing for histamine intolerance and MCAS.</span>
+          </span>
+          <span class="test-chev" aria-hidden="true"></span>
+        </summary>
+        <div class="test-body">
+          <p><strong>What it looks at.</strong> Markers of histamine intolerance and Mast Cell Activation Syndrome (MCAS).</p>
+          <p><strong>Worth considering for.</strong> Flushing, hives, headaches, a racing heart, or allergic-type reactions without a clear trigger.</p>
+          <a class="test-link" href="#schedule">Ask if this test fits you &rarr;</a>
+        </div>
+      </details>
+    </div>
   </div>
 </section>
 
@@ -539,8 +698,7 @@
         <p>We order the one test, or the few, that actually answers the question. Not a panel of everything, just what fits your picture.</p>
       </div>
     </div>
-    <p class="video-note">Wondering about ApoB, Lp(a), or particle size? <a href="/cholesterol-markers/" style="color:var(--gold-text); font-weight:600;">Read our plain-language guide to cholesterol markers &rarr;</a></p>
-    <p class="video-note">Pricing depends on the specific panel, so we don't post a number here. We'll confirm the exact cost with you before anything gets ordered.</p>
+    <p class="video-note">Pricing depends on the specific panel. Where a test has a full guide, the prices are listed there. Either way, we'll confirm the exact cost with you before anything gets ordered.</p>
   </div>
 </section>
 
@@ -572,7 +730,7 @@
           How much does specialty testing cost?
           <span class="faq-icon">+</span>
         </div>
-        <div class="faq-a">It depends on the panel, so we don't post a flat price here. We'll confirm the exact cost with you before anything gets ordered. You'll always know the number before you commit.</div>
+        <div class="faq-a">It depends on the panel. Tests with a full guide, like celiac testing and cholesterol markers, list their prices there. For the rest, we'll confirm the exact cost with you before anything gets ordered. You'll always know the number before you commit.</div>
       </div>
       <div class="faq-item">
         <div class="faq-q" onclick="toggleFaq(this)">
@@ -705,10 +863,21 @@
       "@id": "https://momentumhealthwellnessmn.com/specialty-testing/",
       "url": "https://momentumhealthwellnessmn.com/specialty-testing/",
       "name": "Specialty Testing & Labs in Elk River, MN",
-      "description": "Comprehensive blood work is our starting point. When it points somewhere specific, we add gut, mold, histamine, or DUTCH hormone testing in Elk River, MN.",
+      "description": "Every specialty test we offer in Elk River, MN: comprehensive blood work, celiac, gut, thyroid, cholesterol markers, menopause labs, DUTCH hormones, mold and histamine.",
       "audience": { "@type": "PatientsAudience" },
       "about": { "@id": "https://momentumhealthwellnessmn.com/#clinic" },
       "isPartOf": { "@type": "WebSite", "name": "Momentum Health & Wellness Minnesota", "url": "https://momentumhealthwellnessmn.com/" }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Specialty tests offered",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Comprehensive Blood Work", "url": "https://momentumhealthwellnessmn.com/blood-work-analysis/" },
+        { "@type": "ListItem", "position": 2, "name": "Celiac Disease Testing", "url": "https://momentumhealthwellnessmn.com/specialty-testing/celiac-disease/" },
+        { "@type": "ListItem", "position": 3, "name": "Cholesterol Markers", "url": "https://momentumhealthwellnessmn.com/cholesterol-markers/" },
+        { "@type": "ListItem", "position": 4, "name": "Full Thyroid Panel", "url": "https://momentumhealthwellnessmn.com/thyroid/" },
+        { "@type": "ListItem", "position": 5, "name": "Perimenopause & Menopause Labs", "url": "https://momentumhealthwellnessmn.com/specialty-testing/menopause-labs/" }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -733,7 +902,7 @@
         {
           "@type": "Question",
           "name": "How much does specialty testing cost?",
-          "acceptedAnswer": { "@type": "Answer", "text": "It depends on the panel, so we don't post a flat price here. We'll confirm the exact cost with you before anything gets ordered. You'll always know the number before you commit." }
+          "acceptedAnswer": { "@type": "Answer", "text": "It depends on the panel. Tests with a full guide, like celiac testing and cholesterol markers, list their prices there. For the rest, we'll confirm the exact cost with you before anything gets ordered. You'll always know the number before you commit." }
         },
         {
           "@type": "Question",
@@ -757,6 +926,22 @@
 </script>
 
   <script src="/assets/chat-init.js" defer></script>
+<script>
+(function () {
+  var bar = document.querySelector('.lib-filters'); if (!bar) return;
+  bar.hidden = false;
+  var cards = document.querySelectorAll('.lib-grid .test');
+  bar.addEventListener('click', function (e) {
+    var b = e.target.closest('.chip'); if (!b) return;
+    var f = b.dataset.filter;
+    bar.querySelectorAll('.chip').forEach(function (c) { c.setAttribute('aria-pressed', c === b ? 'true' : 'false'); });
+    cards.forEach(function (c) { c.hidden = !(f === 'all' || c.dataset.cat === f || c.dataset.cat === 'foundation'); });
+  });
+  function openHash() { var t = location.hash && document.getElementById(location.hash.slice(1)); if (t && t.classList.contains('test')) { t.open = true; t.scrollIntoView({ block: 'center' }); } }
+  window.addEventListener('hashchange', openHash); openHash();
+  cards.forEach(function (c) { c.addEventListener('toggle', function () { if (c.open && window.gtag) gtag('event', 'test_card_open', { test: c.querySelector('.test-name').textContent }); }); });
+})();
+</script>
 <script src="/assets/site.js?v=20261201a" defer></script>
 </body>
 </html>
