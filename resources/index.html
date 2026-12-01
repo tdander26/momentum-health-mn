@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Patient Resources: Health Explained Simply | Momentum Health</title>
+  <meta name="description" content="Free patient education from Momentum Health &amp; Wellness in Elk River, MN: interactive models and plain-language guides that explain high blood pressure, cholesterol, celiac testing, menopause labs and more." />
+  <link rel="canonical" href="https://momentumhealthwellnessmn.com/resources/" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="keywords" content="patient resources, patient education, health education, high blood pressure, hypertension, cholesterol, ApoB, celiac, menopause labs, lab results explained, functional medicine, Elk River" />
+
+  <link rel="icon" href="/favicon.ico" sizes="32x32" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Momentum Health &amp; Wellness" />
+  <meta property="og:url" content="https://momentumhealthwellnessmn.com/resources/" />
+  <meta property="og:title" content="Patient Resources: Health Explained Simply" />
+  <meta property="og:description" content="Interactive models and plain-language guides that make complex health problems easier to understand." />
+  <meta property="og:image" content="https://momentumhealthwellnessmn.com/images/og-image.png" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Patient Resources: Health Explained Simply" />
+  <meta name="twitter:description" content="Interactive models and plain-language guides that make complex health problems easier to understand." />
+  <meta name="twitter:image" content="https://momentumhealthwellnessmn.com/images/og-image.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+  <!-- GA4 + Google Ads (attribution fix in /assets/track.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Z8GY6PR3WM"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-Z8GY6PR3WM');
+    gtag('config', 'AW-819343988');
+  </script>
+  <script src="/assets/track.js" defer></script>
+<style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    :root {
+      --gold:       #C9A84C;
+      --gold-light: #E8C97A;
+      --gold-dark:  #A07830;
+      --white:      #ffffff;
+      --ink:        #1A1814;
+      --body:       #3A352E;
+      --muted:      #574F43;
+      --faint:      #5B5346;
+      --gold-text:  #6B4F17;
+      --gold-deep:  #5C4413;
+      --paper:      #FFFFFF;
+      --cream:      #FAF8F3;
+      --cream-2:    #F4EEE2;
+      --cream-3:    #EFE6D4;
+      --border:     rgba(26,24,20,0.10);
+      --border-gold: rgba(160,120,48,0.35);
+      --line:       rgba(26,24,20,0.18);
+      /* Education-model colors (STYLE_GUIDE.md 2a): one per branch, used only inside teaching tools */
+      --model-a:      #8E3B22;
+      --model-a-soft: #F7EAE4;
+      --model-b:      #1E625D;
+      --model-b-soft: #E5F0EE;
+      --model-c:      #574578;
+      --model-c-soft: #EEEAF4;
+      --hl:           #F6E7B8;
+    }
+    body { font-family: 'Inter', sans-serif; color: var(--body); background: var(--paper); line-height: 1.7; overflow-x: hidden; }
+    .container { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+    a { color: var(--gold-text); }
+    a:hover { color: var(--gold-deep); }
+
+    .btn { display: inline-block; padding: 16px 38px; font-size: 0.95rem; font-weight: 700; letter-spacing: 0.07em; text-transform: uppercase; text-decoration: none; border-radius: 4px; transition: all 0.25s ease; border: 2px solid transparent; text-align: center; }
+    .btn-gold { background: var(--gold); color: var(--ink); border-color: var(--gold); }
+    .btn-gold:hover { background: var(--gold-dark); border-color: var(--gold-dark); color: var(--white); }
+    .btn-outline { border: 1px solid rgba(26,24,20,0.33); color: var(--ink); background: transparent; }
+    .btn-outline:hover { border-color: var(--gold); color: var(--gold-text); }
+
+    .section-label { display: block; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold-text); margin-bottom: 12px; }
+    .section-heading { font-family: 'Playfair Display', serif; font-weight: 700; font-size: clamp(1.8rem, 3.5vw, 2.6rem); line-height: 1.2; color: var(--ink); margin-bottom: 12px; text-wrap: balance; }
+    .section-header { max-width: 720px; margin: 0 0 32px; }
+    .section-header p { color: var(--muted); }
+
+    /* ─── HERO ─── */
+    .crumbs { font-size: 0.85rem; color: var(--faint); padding-top: 32px; }
+    .crumbs a { color: var(--faint); text-decoration: none; }
+    .crumbs a:hover { color: var(--gold-deep); text-decoration: underline; }
+    .hero { padding: 24px 0 48px; background: var(--cream); border-bottom: 1px solid var(--border); }
+    .hero h1 { font-family: 'Playfair Display', serif; font-weight: 700; font-size: clamp(2.1rem, 5vw, 3.5rem); line-height: 1.1; color: var(--ink); margin: 12px 0 16px; text-wrap: balance; }
+    .hero h1 em { color: var(--gold-text); }
+    .hero-sub { font-size: 1.05rem; color: var(--body); max-width: 680px; }
+
+    
+    section.block { padding: 80px 0; }
+    section.block.alt { background: var(--cream); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+
+    /* ─── FEATURED MODEL ─── */
+    .feature { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: center; background: var(--paper); border: 1px solid var(--border-gold); border-top: 3px solid var(--gold); border-radius: 12px; padding: 40px; }
+    .feature h2 { font-family: 'Playfair Display', serif; font-weight: 700; font-size: clamp(1.6rem, 3vw, 2.2rem); line-height: 1.2; color: var(--ink); margin-bottom: 12px; text-wrap: balance; }
+    .feature p { color: var(--body); }
+    .feature ul { list-style: none; display: grid; gap: 8px; margin: 20px 0 28px; }
+    .feature li { display: grid; grid-template-columns: 22px 1fr; gap: 10px; font-size: 0.95rem; }
+    .feature li .icon { color: var(--green); margin-top: 4px; }
+    .feature .type { display: inline-flex; align-items: center; gap: 8px; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold-text); margin-bottom: 12px; }
+    .feature .type .icon { color: var(--gold-deep); font-size: 1rem; }
+
+    .mini { background: var(--cream); border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 0; }
+    .mini .root { align-self: center; background: var(--ink); color: var(--white); border-radius: 12px; padding: 12px 20px; text-align: center; font-family: 'Playfair Display', serif; font-weight: 700; font-size: 1.1rem; }
+    .mini .stem { width: 2px; height: 20px; background: var(--line); align-self: center; }
+    .mini .bar { height: 2px; background: var(--line); margin: 0 16.66%; }
+    .mini .kids { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+    .mini .k { position: relative; padding-top: 20px; min-width: 0; }
+    .mini .k::before { content: ""; position: absolute; top: 0; left: 50%; width: 2px; height: 20px; background: var(--line); }
+    .mini .kc { background: var(--soft); border: 1px solid var(--c); border-radius: 12px; padding: 10px; text-align: center; height: 100%; }
+    .mini .kc b { display: block; color: var(--c); font-family: 'Playfair Display', serif; font-size: 1.3rem; line-height: 1; }
+    .mini .kc span { display: block; font-size: 0.8rem; font-weight: 600; color: var(--ink); line-height: 1.35; margin-top: 6px; }
+    .mini svg.pipe { display: block; width: 100%; height: auto; margin-top: 8px; }
+    .mini .cap { text-align: center; font-size: 0.85rem; color: var(--muted); margin-top: 16px; }
+    .k-a { --c: var(--model-a); --soft: var(--model-a-soft); }
+    .k-b { --c: var(--model-b); --soft: var(--model-b-soft); }
+    .k-c { --c: var(--model-c); --soft: var(--model-c-soft); }
+
+    /* ─── CARD GRID ─── */
+    .grid { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+    .res { display: flex; flex-direction: column; gap: 8px; background: var(--paper); border: 1px solid var(--border); border-radius: 12px; padding: 32px; text-decoration: none; color: var(--body); transition: border-color 0.2s; }
+    .res:hover { border-color: rgba(160,120,48,0.8); color: var(--body); }
+    .res .why-icon { margin-bottom: 8px; }
+    .res .kind { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold-text); }
+    .res h3 { font-family: 'Playfair Display', serif; font-size: 1.25rem; font-weight: 700; color: var(--ink); line-height: 1.3; }
+    .res p { font-size: 0.95rem; color: var(--muted); }
+    .res .more { margin-top: auto; padding-top: 8px; font-size: 0.9rem; font-weight: 600; color: var(--gold-text); }
+    .grid.dense .res { padding: 24px; }
+    .grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    @media (max-width: 720px) { .grid.two { grid-template-columns: 1fr; } }
+
+    .blog-list { list-style: none; display: grid; gap: 0; border-top: 1px solid var(--border); }
+    .blog-list li { border-bottom: 1px solid var(--border); }
+    .blog-list a { display: grid; grid-template-columns: 1fr auto; gap: 16px; align-items: baseline; padding: 16px 0; text-decoration: none; color: var(--ink); font-weight: 600; }
+    .blog-list a span { font-weight: 400; font-size: 0.9rem; color: var(--muted); }
+    .blog-list a:hover { color: var(--gold-text); }
+    .blog-more { margin-top: 20px; font-weight: 600; }
+
+    .disclaim { margin-top: 40px; font-size: 0.9rem; color: var(--faint); max-width: 760px; }
+
+    .cta { text-align: center; }
+    .cta .section-header { margin: 0 auto 32px; }
+    .cta-row { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+    .cta-alt { margin-top: 24px; color: var(--muted); font-size: 0.95rem; }
+    .cta-alt a { display: inline-flex; align-items: center; gap: 6px; }
+
+    @media (max-width: 820px) {
+      .feature { grid-template-columns: 1fr; padding: 24px; gap: 28px; }
+    }
+    @media (max-width: 640px) {
+      section.block { padding: 56px 0; }
+      .res { padding: 24px; }
+      .mini { padding: 16px; }
+      .mini .kc span { font-size: 0.8rem; }
+      .blog-list a { grid-template-columns: 1fr; gap: 2px; }
+    }
+  </style>
+  <link rel="stylesheet" href="/assets/icons.css" />
+  <link rel="stylesheet" href="/assets/site.css?v=20261201b" />
+</head>
+<body>
+
+<!-- site-header -->
+<header class="mh-header" id="mh-header">
+  <div class="mh-header-inner">
+    <a href="/" class="mh-logo" aria-label="Momentum Health &amp; Wellness, home">
+      <span class="mh-mark" aria-hidden="true">M</span>
+      <span class="mh-logo-text">
+        <span class="mh-logo-name">Momentum Health &amp; Wellness</span>
+        <span class="mh-logo-sub">Elk River, Minnesota</span>
+      </span>
+    </a>
+    <div class="mh-nav" role="navigation" aria-label="Main">
+      <ul class="mh-links">
+        <li><a href="/#about">About</a></li>
+        <li><a href="/#focus">Conditions</a></li>
+        <li><a href="/#doctors">Our Doctors</a></li>
+        <li><a href="/#services">Services</a></li>
+        <li><a href="/#reviews">Reviews</a></li>
+        <li><a href="/resources/">Resources</a></li>
+      <li><a href="/blog/">Blog</a></li>
+        <li><a href="/#contact">Contact</a></li>
+      </ul>
+      <a href="/start" class="mh-cta">Start Now</a>
+    </div>
+    <a href="/search/" class="mh-search" aria-label="Search the site"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-search"/></svg></a>
+    <button class="mh-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mh-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mh-menu" id="mh-menu" hidden>
+    <ul>
+      <li><a href="/#about">About</a></li>
+      <li><a href="/#focus">Conditions</a></li>
+      <li><a href="/#doctors">Our Doctors</a></li>
+      <li><a href="/#services">Services</a></li>
+      <li><a href="/#reviews">Reviews</a></li>
+      <li><a href="/resources/">Resources</a></li>
+      <li><a href="/blog/">Blog</a></li>
+      <li><a href="/#contact">Contact</a></li>
+      <li><a href="tel:+17637609176"><svg class="icon icon-lead" aria-hidden="true"><use href="/assets/icons.svg#i-phone"/></svg>(763) 760-9176</a></li>
+    </ul>
+    <a href="/start" class="mh-cta">Start Now</a>
+  </div>
+</header>
+<!-- /site-header -->
+
+<main>
+<section class="hero">
+  <div class="container">
+    <p class="crumbs"><a href="/">Home</a> / Resources</p>
+    <span class="section-label" style="margin-top:16px">Patient Resources</span>
+    <h1>Complex Health Problems, <em>Explained Simply</em></h1>
+    <p class="hero-sub">Most health problems make sense once you can see how the pieces fit. These free tools and guides show you the whole picture in plain words, so you can understand what is going on and ask better questions at your next visit.</p>
+  </div>
+</section>
+
+<section class="block" id="models">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Interactive Models</span>
+      <h2 class="section-heading">See the Whole Picture</h2>
+      <p>Explore a health problem from the top down. Start with the big idea, then open each branch to see what drives it.</p>
+    </div>
+
+    <article class="feature">
+      <div>
+        <span class="type"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-network"/></svg>High Blood Pressure</span>
+        <h2>The Pressure Tree</h2>
+        <p>Every cause of high blood pressure comes back to one of three problems. This map traces more than 80 causes, from salt and sleep apnea to hormones and stiff arteries, back to the one they belong to.</p>
+        <ul>
+          <li><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg><span>Switch between plain words and clinician detail</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg><span>See which number each cause raises, top or bottom</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg><span>Light up the root causes functional medicine looks at</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg><span>Search for any cause, like licorice or snoring</span></li>
+        </ul>
+        <a href="/resources/high-blood-pressure-causes/" class="btn btn-gold">Explore the Pressure Tree</a>
+      </div>
+      <div class="mini" aria-hidden="true">
+        <div class="root">High Blood Pressure</div>
+        <div class="stem"></div>
+        <div class="bar"></div>
+        <div class="kids">
+          <div class="k k-a"><div class="kc"><b>A</b><span>Too much blood pushed in</span>
+            <svg class="pipe" viewBox="0 0 100 34"><rect x="2" y="7" width="96" height="20" rx="10" fill="var(--cream-3)"/><rect x="6" y="10" width="88" height="14" rx="7" fill="var(--model-a)"/></svg></div></div>
+          <div class="k k-b"><div class="kc"><b>B</b><span>Small pipes too narrow</span>
+            <svg class="pipe" viewBox="0 0 100 34"><path d="M2 7 H30 C40 7 42 13 50 13 C58 13 60 7 70 7 H98 V27 H70 C60 27 58 21 50 21 C42 21 40 27 30 27 H2 Z" fill="var(--cream-3)"/><path d="M6 10 H30 C39 10 42 15 50 15 C58 15 61 10 70 10 H94 V24 H70 C61 24 58 19 50 19 C42 19 39 24 30 24 H6 Z" fill="var(--model-b)"/></svg></div></div>
+          <div class="k k-c"><div class="kc"><b>C</b><span>Big pipes too stiff</span>
+            <svg class="pipe" viewBox="0 0 100 34"><rect x="2" y="7" width="96" height="20" rx="2" fill="var(--model-c)" opacity=".35"/><rect x="6" y="10" width="88" height="14" rx="1" fill="var(--model-c)"/></svg></div></div>
+        </div>
+        <p class="cap">Pressure = how much blood is pushed × how hard the pipes push back</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="block alt" id="guides">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Guides and Explainers</span>
+      <h2 class="section-heading">Understand Your Health and Your Labs</h2>
+      <p>Short, plain-language guides to topics our patients ask about most.</p>
+    </div>
+    <div class="grid two">
+      <a class="res" href="/blog/why-blood-pressure-goes-up/">
+        <div class="why-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-heart-pulse"/></svg></div>
+        <span class="kind">Article · 5 min</span>
+        <h3>Why Does Blood Pressure Go Up?</h3>
+        <p>The simple answer, with pictures: too much blood, pipes too narrow, or pipes too stiff, and which number each one raises.</p>
+        <span class="more">Read the article →</span>
+      </a>
+      <a class="res" href="/cholesterol-markers/">
+        <div class="why-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-chart-line"/></svg></div>
+        <span class="kind">Lab Guide</span>
+        <h3>Cholesterol Markers Explained</h3>
+        <p>The standard lipid panel, ApoB, Lp(a) and the NMR particle test. What each one tells you and how "normal" has changed.</p>
+        <span class="more">Read the guide →</span>
+      </a>
+      <a class="res" href="/specialty-testing/celiac-disease/">
+        <div class="why-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-wheat"/></svg></div>
+        <span class="kind">Lab Guide</span>
+        <h3>Celiac Disease Testing</h3>
+        <p>Which celiac blood test fits your situation, what a positive or negative result means, and why you need to be eating gluten first.</p>
+        <span class="more">Read the guide →</span>
+      </a>
+      <a class="res" href="/specialty-testing/menopause-labs/">
+        <div class="why-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-calendar-range"/></svg></div>
+        <span class="kind">Lab Guide</span>
+        <h3>Menopause Labs, Stage by Stage</h3>
+        <p>How FSH, estradiol, AMH and LH tend to change through perimenopause, and why one blood test rarely tells the whole story.</p>
+        <span class="more">Read the guide →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="visit">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Before and After Your Visit</span>
+      <h2 class="section-heading">Getting Ready, Getting Results</h2>
+    </div>
+    <div class="grid dense">
+      <a class="res" href="/lab-instructions.html">
+        <div class="why-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-syringe"/></svg></div>
+        <h3>Getting Your Labs Drawn</h3>
+        <p>Payment, fasting, where to get drawn, and how you will see your results.</p>
+        <span class="more">See the steps →</span>
+      </a>
+      <a class="res" href="/video-report-of-findings/">
+        <div class="why-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-file-search"/></svg></div>
+        <h3>Video Report of Findings</h3>
+        <p>Not local? Get labs drawn near you, and Dr. Anderson records a video walking through your results.</p>
+        <span class="more">How it works →</span>
+      </a>
+      <a class="res" href="/specialty-testing/">
+        <div class="why-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-test-tubes"/></svg></div>
+        <h3>Specialty Testing</h3>
+        <p>Every test we offer in one place, from blood panels to stool, breath, DUTCH and mold testing.</p>
+        <span class="more">See all tests →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="blog">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">From the Blog</span>
+      <h2 class="section-heading">More Reading</h2>
+    </div>
+    <ul class="blog-list">
+      <li><a href="/blog/pmos-formerly-pcos-blood-sugar/">PMOS (Formerly PCOS) and Blood Sugar <span>Hormones</span></a></li>
+      <li><a href="/blog/hot-flashes-natural-relief/">Hot Flashes: Natural Relief for Menopause <span>Hormones</span></a></li>
+      <li><a href="/blog/gut-gallbladder-constipation/">The Gut-Gallbladder Connection <span>Digestion</span></a></li>
+      <li><a href="/blog/preparing-your-body-for-pregnancy/">Preparing Your Body for Pregnancy <span>Fertility</span></a></li>
+    </ul>
+    <p class="blog-more"><a href="/blog/">See every article →</a></p>
+    <p class="disclaim">These resources are for general education. They explain how the body works; they cannot tell you what is going on in your own body, and they are not medical advice. Please talk with your own doctor before you change any medicine or treatment.</p>
+  </div>
+</section>
+
+<section class="block cta" id="schedule">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Talk With Us</span>
+      <h2 class="section-heading">Have a Question These Don't Answer?</h2>
+      <p>Start with a free 15-minute phone call. We will listen to your story and tell you honestly whether we can help.</p>
+    </div>
+    <div class="cta-row">
+      <a href="/free-consult/" class="btn btn-gold">Free Phone Consult First</a>
+      <a href="/start" class="btn btn-outline">Start as a New Patient</a>
+    </div>
+    <p class="cta-alt">
+      <a href="sms:+17637609176"><svg class="icon icon-lead" aria-hidden="true"><use href="/assets/icons.svg#i-message-square-text"/></svg>Text (763) 760-9176</a>
+    </p>
+  </div>
+</section>
+</main>
+
+<!-- site-footer -->
+<footer class="mh-footer">
+  <div class="mh-footer-inner">
+    <div class="mh-footer-grid">
+      <div class="mh-footer-brand">
+        <a href="/" class="mh-logo" aria-label="Momentum Health &amp; Wellness, home">
+          <span class="mh-mark" aria-hidden="true">M</span>
+          <span class="mh-logo-text">
+            <span class="mh-logo-name">Momentum Health &amp; Wellness</span>
+            <span class="mh-logo-sub">Elk River, Minnesota</span>
+          </span>
+        </a>
+        <p>Functional medicine for gut, thyroid, hormones, and the problems that standard labs call normal. Serving Elk River, Otsego, Zimmerman, Rogers, Ramsey, Big Lake, and the northwest metro.</p>
+      </div>
+      <div class="mh-footer-col">
+        <h2>Practice</h2>
+        <ul>
+          <li><a href="/#about">About</a></li>
+          <li><a href="/dr-todd-anderson/">Dr. Todd Anderson</a></li>
+          <li><a href="/dr-anna-payne/">Dr. Anna Payne</a></li>
+          <li><a href="/#reviews">Reviews</a></li>
+          <li><a href="/start">New Patients</a></li>
+          <li><a href="/resources/">Patient Resources</a></li>
+          <li><a href="/blog/">Blog</a></li>
+        </ul>
+      </div>
+      <div class="mh-footer-col">
+        <h2>Care</h2>
+        <ul>
+          <li><a href="/thyroid/">Thyroid</a></li>
+          <li><a href="/hashimotos/">Hashimoto's</a></li>
+          <li><a href="/hormones/">Hormones</a></li>
+          <li><a href="/gut-health/">Gut Health</a></li>
+          <li><a href="/blood-work-analysis/">Blood Work Analysis</a></li>
+          <li><a href="/specialty-testing/">Specialty Testing</a></li>
+          <li><a href="/labs-supplements.html">Labs &amp; Supplements</a></li>
+        </ul>
+      </div>
+      <div class="mh-footer-col">
+        <h2>Visit</h2>
+        <ul class="mh-footer-contact">
+          <li><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-map-pin"/></svg><a href="https://www.google.com/maps/search/?api=1&amp;query=231+Main+St+NW+Ste+2+Elk+River+MN+55330" target="_blank" rel="noopener">231 Main Street NW, Suite 2<br>Elk River, MN 55330</a></li>
+          <li><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-phone"/></svg><a href="tel:+17637609176">(763) 760-9176</a></li>
+          <li><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-message-square-text"/></svg><a href="sms:+17637609176">Text us</a></li>
+          <li><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-mail"/></svg><a href="mailto:office@momentumhealthwellnessmn.com">office@<wbr>momentumhealthwellnessmn.com</a></li>
+          <li><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-clock"/></svg><span>Mon to Thu, 10:00 to 1:30 and 3:00 to 6:00<br>By appointment</span></li>
+        </ul>
+      </div>
+    </div>
+    <p class="mh-footer-legal">Dr. Todd Anderson and Dr. Anna Payne are licensed Chiropractic Doctors and Applied Kinesiologists in the State of Minnesota. Information on this website is for general education only. It is not medical advice and does not create a doctor-patient relationship. These statements have not been evaluated by the Food and Drug Administration. If you have or suspect a medical problem, contact your health care provider promptly.</p>
+    <p class="mh-footer-copy">© 2026 Momentum Health &amp; Wellness Minnesota</p>
+  </div>
+</footer>
+<!-- /site-footer -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://momentumhealthwellnessmn.com/resources/#page",
+      "url": "https://momentumhealthwellnessmn.com/resources/",
+      "name": "Patient Resources: Health Explained Simply",
+      "description": "Interactive models and plain-language guides that explain high blood pressure, cholesterol, celiac testing, menopause labs and more.",
+      "inLanguage": "en-US",
+      "audience": { "@type": "PeopleAudience", "audienceType": "Patient" },
+      "publisher": { "@type": "MedicalClinic", "name": "Momentum Health & Wellness Minnesota", "url": "https://momentumhealthwellnessmn.com/" },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "The Pressure Tree: What Causes High Blood Pressure", "url": "https://momentumhealthwellnessmn.com/resources/high-blood-pressure-causes/" },
+          { "@type": "ListItem", "position": 2, "name": "Why Does Blood Pressure Go Up?", "url": "https://momentumhealthwellnessmn.com/blog/why-blood-pressure-goes-up/" },
+          { "@type": "ListItem", "position": 3, "name": "Cholesterol Markers Explained", "url": "https://momentumhealthwellnessmn.com/cholesterol-markers/" },
+          { "@type": "ListItem", "position": 4, "name": "Celiac Disease Testing", "url": "https://momentumhealthwellnessmn.com/specialty-testing/celiac-disease/" },
+          { "@type": "ListItem", "position": 5, "name": "Menopause Labs, Stage by Stage", "url": "https://momentumhealthwellnessmn.com/specialty-testing/menopause-labs/" }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://momentumhealthwellnessmn.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Resources", "item": "https://momentumhealthwellnessmn.com/resources/" }
+      ]
+    }
+  ]
+}
+</script>
+<script src="/assets/site.js?v=20261201b" defer></script>
+</body>
+</html>

@@ -64,6 +64,18 @@ Text values above are from the readability pass (PR #6). All of them pass WCAG A
 
 No other colors. No blue links, no red alerts on marketing pages, no gradients except the gold button and icon-badge tint.
 
+### Teaching-model colors (Resources tools only)
+
+Interactive teaching models under `/resources/` sometimes need to tell three branches apart at a glance (for example the Pressure Tree's "too much blood / pipes too narrow / pipes too stiff"). For that one job, and only inside the model, use these muted earth tones. Each passes WCAG AA as text on white and on its own soft tint. Always pair the color with a letter or label so it never carries meaning alone.
+
+| Token | Value | Soft tint | Value |
+|---|---|---|---|
+| `--model-a` | `#8E3B22` (rust) | `--model-a-soft` | `#F7EAE4` |
+| `--model-b` | `#1E625D` (deep teal) | `--model-b-soft` | `#E5F0EE` |
+| `--model-c` | `#574578` (plum) | `--model-c-soft` | `#EEEAF4` |
+
+Do not use them for buttons, links, headings outside the model, or anywhere else on the site.
+
 ---
 
 ## 3. Type
@@ -212,6 +224,8 @@ Reuse these meanings so the same idea always gets the same picture.
 | Order / paperwork | `i-clipboard-list` |
 | Results review | `i-file-search` |
 | Analysis, trends | `i-chart-line` |
+| Article, guide | `i-book-open` |
+| Interactive model, cause tree | `i-network` |
 | Sit-down visit | `i-messages-square` |
 | Degree | `i-graduation-cap` |
 | Certification | `i-badge-check` |
