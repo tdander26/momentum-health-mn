@@ -6,6 +6,7 @@
   <title>Perimenopause and Menopause Labs: FSH, Estradiol, AMH by Stage | Momentum Health</title>
   <meta name="description" content="How FSH, estradiol, AMH and LH change through perimenopause and menopause, stage by stage. See where typical lab patterns fall, what can throw results off, and what the tests cost. Elk River, MN." />
   <link rel="canonical" href="https://momentumhealthwellnessmn.com/specialty-testing/menopause-labs/" />
+  <meta name="keywords" content="perimenopause, menopause, menopausal, postmenopause, hot flashes, night sweats, irregular periods, FSH, estradiol, AMH, LH, hormone test, menopause blood test, thyroid, TSH, DUTCH test, hormone panel" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
 
   <link rel="icon" href="/favicon.ico" sizes="32x32" />
@@ -175,6 +176,50 @@
     .why-title { font-weight: 700; color: var(--ink); margin-bottom: 4px; }
     .why-desc { font-size: 0.95rem; color: var(--muted); }
 
+    /* ─── THYROID ─── */
+    .thy { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: start; }
+    .thy h2 { text-align: left; }
+    .thy-lede { color: var(--muted); margin-bottom: 20px; }
+    .overlap { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .overlap div { display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-left: 3px solid var(--gold); border-radius: 6px; background: var(--cream); font-size: 0.92rem; font-weight: 600; color: var(--ink); }
+    .overlap .icon { color: var(--gold-deep); flex-shrink: 0; }
+    .thy-card { background: var(--paper); border: 1px solid var(--border-gold); border-top: 3px solid var(--gold); border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 12px; }
+    .thy-card h3 { font-family: 'Playfair Display', serif; font-size: 1.25rem; color: var(--ink); display: flex; align-items: center; gap: 10px; }
+    .thy-card h3 .icon { color: var(--gold-deep); }
+    .thy-card ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .thy-card li { font-size: 0.93rem; color: var(--body); padding-left: 16px; position: relative; }
+    .thy-card li::before { content: ""; position: absolute; left: 0; top: 0.7em; width: 6px; height: 6px; border-radius: 999px; background: var(--gold); }
+    .thy-card li b { color: var(--ink); }
+    .thy-card .more { font-size: 0.93rem; font-weight: 600; }
+
+    /* ─── DUTCH ─── */
+    .dutch { display: grid; grid-template-columns: auto 1fr; gap: 24px; align-items: start; background: var(--paper); border: 1px solid var(--border-gold); border-radius: 12px; padding: 32px; }
+    .dutch .badge { width: 56px; height: 56px; border-radius: 999px; background: var(--cream-3); color: var(--gold-deep); display: flex; align-items: center; justify-content: center; }
+    .dutch .badge .icon { width: 26px; height: 26px; }
+    .dutch h3 { font-family: 'Playfair Display', serif; font-size: 1.4rem; color: var(--ink); margin-bottom: 8px; }
+    .dutch p { color: var(--muted); margin-bottom: 12px; }
+    .dutch .cmp { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 16px 0; }
+    .dutch .cmp div { background: var(--cream); border-radius: 6px; padding: 12px 14px; font-size: 0.9rem; color: var(--body); }
+    .dutch .cmp b { display: block; color: var(--ink); font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 4px; }
+
+    /* ─── SYSTEMS CHECK ─── */
+    .syscheck { display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: center; background: var(--ink); color: var(--white); border-radius: 12px; padding: 32px; margin-bottom: 32px; }
+    .syscheck .section-label { color: var(--gold-light); margin-bottom: 8px; }
+    .syscheck h3 { font-family: 'Playfair Display', serif; font-size: 1.5rem; line-height: 1.25; margin-bottom: 8px; }
+    .syscheck p { color: rgba(255,255,255,0.85); font-size: 0.95rem; }
+    .syscheck .side { text-align: center; display: flex; flex-direction: column; gap: 12px; align-items: center; }
+    .syscheck .big { font-family: 'Playfair Display', serif; font-size: 2.2rem; font-weight: 700; line-height: 1; }
+    .syscheck .big small { display: block; font-family: 'Inter', sans-serif; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255,255,255,0.75); margin-top: 6px; }
+    .syscheck .btn-outline { color: var(--white); border-color: rgba(255,255,255,0.5); padding: 12px 24px; }
+    .syscheck .btn-outline:hover { color: var(--gold-light); border-color: var(--gold-light); }
+
+    /* ─── APPROACH NOTE ─── */
+    .approach-note { display: grid; grid-template-columns: auto 1fr; gap: 20px; align-items: start; max-width: 820px; margin: 0 auto; background: var(--cream-2); border-radius: 12px; padding: 28px 32px; }
+    .approach-note .badge { width: 48px; height: 48px; border-radius: 12px; background: var(--paper); color: var(--gold-deep); display: flex; align-items: center; justify-content: center; }
+    .approach-note h3 { font-family: 'Playfair Display', serif; font-size: 1.3rem; color: var(--ink); margin-bottom: 6px; }
+    .approach-note p { color: var(--body); font-size: 0.95rem; }
+    .approach-note p + p { margin-top: 8px; }
+
     /* ─── TABLE ─── */
     main, section.block, .container { min-width: 0; }
     .tablewrap { max-width: 100%; overflow-x: auto; background: var(--paper); border: 1px solid var(--border); border-radius: 12px; }
@@ -216,7 +261,10 @@
       .axis div { font-size: 0.8rem; padding: 8px 2px 0; }
       .axis small { display: none; }
       .fmp span { left: 4px; font-size: 0.75rem; padding: 0 4px; }
-      .markers, .patterns, .why-grid { grid-template-columns: 1fr; }
+      .markers, .patterns, .why-grid, .thy, .overlap, .dutch .cmp { grid-template-columns: 1fr; }
+      .dutch { grid-template-columns: 1fr; padding: 24px; }
+      .syscheck, .approach-note { grid-template-columns: 1fr; padding: 24px; }
+      .syscheck .side { align-items: flex-start; text-align: left; }
       .rr { grid-template-columns: 1fr; gap: 2px; }
     }
     @media (max-width: 520px) {
@@ -224,7 +272,7 @@
     }
   </style>
   <link rel="stylesheet" href="/assets/icons.css" />
-  <link rel="stylesheet" href="/assets/site.css?v=20261127c" />
+  <link rel="stylesheet" href="/assets/site.css?v=20261201a" />
 </head>
 <body>
 
@@ -250,6 +298,7 @@
       </ul>
       <a href="/start" class="mh-cta">Start Now</a>
     </div>
+    <a href="/search/" class="mh-search" aria-label="Search the site"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-search"/></svg></a>
     <button class="mh-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mh-menu">
       <span></span><span></span><span></span>
     </button>
@@ -282,13 +331,47 @@
       <span><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-syringe"/></svg>One blood draw</span>
       <span><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-calendar-range"/></svg>Timed to your cycle if you still have one</span>
       <span><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-test-tubes"/></svg>Core hormone panel $114.33</span>
+      <span><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-thyroid"/></svg>Thyroid checked too</span>
     </div>
     <p class="edu">This page is general education. Lab ranges overlap from one stage to the next, and no single number tells you which stage you're in. Your doctor reads them alongside your age, your cycles and how you feel.</p>
   </div>
 </section>
 
+<!-- ─── THYROID FIRST ─── -->
+<section class="block" id="thyroid">
+  <div class="container">
+    <div class="thy">
+      <div>
+        <span class="section-label">Rule Out Thyroid First</span>
+        <h2 class="section-heading">Is It Perimenopause, or Is It Your Thyroid?</h2>
+        <p class="thy-lede">Thyroid problems are common in women in their 40s and 50s, and they look a lot like perimenopause. Many of the same symptoms show up with both, and some people have both at once. That's why thyroid is part of how we look at menopause labs.</p>
+        <div class="overlap">
+          <div><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-battery-low"/></svg>Fatigue</div>
+          <div><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-cloud-sun-rain"/></svg>Mood swings</div>
+          <div><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-moon"/></svg>Poor sleep</div>
+          <div><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-scale"/></svg>Weight change</div>
+          <div><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-calendar-range"/></svg>Irregular periods</div>
+          <div><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-heart-pulse"/></svg>Racing heart</div>
+          <div><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-hair"/></svg>Hair thinning</div>
+          <div><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-cloud-fog"/></svg>Brain fog</div>
+        </div>
+      </div>
+      <div class="thy-card">
+        <h3><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-thyroid"/></svg>How Thyroid Fits In</h3>
+        <ul>
+          <li><b>TSH is built into the core panel,</b> so a thyroid screen comes with every menopause lab draw.</li>
+          <li><b>A normal TSH isn't the whole story.</b> We often look further with free T4, free T3 and thyroid antibodies (TPO and thyroglobulin), which can show Hashimoto's years before TSH moves. The full Systems Check panel includes this complete thyroid picture.</li>
+          <li><b>Thyroid can shift your cycles too.</b> Both an underactive and an overactive thyroid can make periods heavier, lighter or irregular.</li>
+          <li><b>Hormone changes can unmask thyroid issues.</b> Estrogen affects the proteins that carry thyroid hormone, so it's worth rechecking thyroid as you move through the transition.</li>
+        </ul>
+        <p class="more"><a href="/thyroid/">More on thyroid care &rarr;</a> &nbsp; <a href="/hashimotos/">Hashimoto's &rarr;</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ─── THE TRANSITION ─── -->
-<section class="block" id="stages">
+<section class="block alt" id="stages">
   <div class="container">
     <div class="section-header">
       <span class="section-label">The Transition at a Glance</span>
@@ -389,7 +472,7 @@
 </section>
 
 <!-- ─── MARKER BY MARKER ─── -->
-<section class="block alt" id="markers">
+<section class="block" id="markers">
   <div class="container">
     <div class="section-header">
       <span class="section-label">Marker by Marker</span>
@@ -442,7 +525,7 @@
 </section>
 
 <!-- ─── PATTERNS ─── -->
-<section class="block" id="patterns">
+<section class="block alt" id="patterns">
   <div class="container">
     <div class="section-header">
       <span class="section-label">Putting It Together</span>
@@ -450,7 +533,7 @@
       <p>These are patterns doctors often see together. They show where a set of results usually lines up on the transition. They aren't a diagnosis on their own.</p>
     </div>
     <div class="patterns">
-      <div class="pat p1"><div><span class="where">Reproductive range</span><div class="if">FSH under 10, estradiol normal, AMH over 1.0</div><div class="then"><strong>Labs that don't look like perimenopause yet.</strong> If symptoms are real anyway, thyroid, iron, blood sugar, sleep and stress are common places to look next.</div></div></div>
+      <div class="pat p1"><div><span class="where">Reproductive range</span><div class="if">FSH under 10, estradiol normal, AMH over 1.0</div><div class="then"><strong>Labs that don't look like perimenopause yet.</strong> If symptoms are real anyway, thyroid, iron, blood sugar, sleep and stress are common places to look next. That is what the full Systems Check panel is built to cover.</div></div></div>
       <div class="pat p2"><div><span class="where">Early transition</span><div class="if">FSH normal, estradiol over 80, AMH low</div><div class="then"><strong>The early shift FSH alone can miss.</strong> The estradiol surge holds FSH down, while AMH shows the reserve is lower.</div></div></div>
       <div class="pat p2"><div><span class="where">Early transition</span><div class="if">FSH 10 to 25, AMH 0.2 to 1.0</div><div class="then"><strong>A typical early perimenopause picture.</strong> Because FSH bounces, doctors often repeat it 4 to 6 weeks later before reading much into it.</div></div></div>
       <div class="pat p3"><div><span class="where">Late transition</span><div class="if">FSH over 25, AMH under 0.2, periods 60+ days apart</div><div class="then"><strong>A typical late perimenopause picture.</strong> In studies, the final period often comes within 1 to 2 years from here.</div></div></div>
@@ -461,7 +544,7 @@
 </section>
 
 <!-- ─── WHAT THROWS LABS OFF ─── -->
-<section class="block alt" id="caveats">
+<section class="block" id="caveats">
   <div class="container">
     <div class="section-header">
       <span class="section-label">Before You Read Too Much Into One Result</span>
@@ -497,6 +580,29 @@
   </div>
 </section>
 
+<!-- ─── DUTCH ─── -->
+<section class="block alt" id="dutch">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Beyond Blood Work</span>
+      <h2 class="section-heading">Where the DUTCH Test Fits</h2>
+      <p>Blood work shows where your hormone levels are on the day of the draw. When the picture needs more depth, we often add DUTCH testing.</p>
+    </div>
+    <div class="dutch">
+      <div class="badge"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-flask-conical"/></svg></div>
+      <div>
+        <h3>DUTCH Hormone Testing</h3>
+        <p>DUTCH is a dried urine test you collect at home over a day. It shows not just your hormone levels but how your body breaks them down, along with your cortisol rhythm from morning to night. That makes it useful in perimenopause, when stress hormones, sleep and estrogen balance are all shifting at once.</p>
+        <div class="cmp">
+          <div><b>Blood Panel</b>FSH, LH, estradiol, AMH and TSH. Shows where you are in the transition and rules out look-alikes.</div>
+          <div><b>DUTCH</b>Estrogen and progesterone metabolites, androgens, and a 4-point cortisol curve. Shows how your body is handling the change.</div>
+        </div>
+        <p style="margin-bottom:0"><a href="/specialty-testing/" style="font-weight:600">Learn more about DUTCH testing &rarr;</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ─── TESTS AND PRICES ─── -->
 <section class="block" id="tests">
   <div class="container">
@@ -505,16 +611,28 @@
       <h2 class="section-heading">Menopause Lab Tests and Prices</h2>
       <p>The core panel covers the four markers most often used to see where you are in the transition. The others are add-ons for specific situations.</p>
     </div>
+    <div class="syscheck">
+      <div>
+        <span class="section-label">How We Usually Order It</span>
+        <h3>Menopause Labs Plus the Full Systems Check Panel</h3>
+        <p>Hormones don't change in a vacuum. Thyroid, blood sugar, iron, vitamin D, inflammation and stress all shape how the transition feels. That's why we often run the menopause markers together with our full Systems Check panel: over 60 markers, including a complete thyroid picture, in the same blood draw. It gives a much more complete picture of what might be influencing your symptoms.</p>
+      </div>
+      <div class="side">
+        <span class="big">$216.30<small>Systems Check panel</small></span>
+        <a href="/blood-work-analysis/" class="btn btn-outline">See What's On It</a>
+      </div>
+    </div>
     <div class="tablewrap">
       <table>
         <caption>Patient prices from our LabCorp test menu, December 2026. The blood draw fee is separate.</caption>
         <thead><tr><th scope="col">Test</th><th scope="col">What It Shows</th><th scope="col" class="p">Price</th></tr></thead>
         <tbody>
           <tr class="core"><td class="c">Core Hormone Panel<span class="pick">Most Common</span></td><td>FSH + LH, estradiol, AMH and TSH together</td><td class="p">$114.33</td></tr>
+          <tr><td class="c">Full Systems Check Panel</td><td>60+ markers: blood count, metabolic, lipids, complete thyroid, iron, vitamin D, inflammation, blood sugar and insulin. <a href="/blood-work-analysis/">Details</a></td><td class="p">$216.30</td></tr>
           <tr><td class="c">FSH + LH</td><td>The main signal hormones. FSH rises as the transition advances.</td><td class="p">$22.66</td></tr>
           <tr><td class="c">Estradiol, LC-MS/MS</td><td>Sensitive estrogen test that stays accurate at low levels. Read alongside FSH.</td><td class="p">$30.90</td></tr>
           <tr><td class="c">AMH</td><td>Remaining ovarian reserve. Steady across the cycle.</td><td class="p">$54.59</td></tr>
-          <tr><td class="c">TSH</td><td>Thyroid screen, since thyroid problems can mimic perimenopause</td><td class="p">$6.18</td></tr>
+          <tr><td class="c">TSH</td><td>Thyroid screen, included in the core panel. Thyroid problems are one of the most common perimenopause look-alikes.</td><td class="p">$6.18</td></tr>
           <tr><td class="c">Prolactin</td><td>Often added when periods stop, or with headaches or nipple discharge</td><td class="p">$9.27</td></tr>
           <tr><td class="c">hCG, Quantitative</td><td>Pregnancy is still possible in perimenopause</td><td class="p">$9.27</td></tr>
           <tr><td class="c">Progesterone</td><td>Drawn about 7 days after ovulation to look at the second half of the cycle</td><td class="p">Ask</td></tr>
@@ -548,19 +666,41 @@
         <p>FSH bounces up and down in early perimenopause, so a normal value on one day is common. A high estradiol early in the cycle can also push FSH down and hide the shift. AMH, which stays steady across the cycle, often fills in the picture when FSH looks normal.</p>
       </details>
       <details>
+        <summary>Can thyroid problems feel like perimenopause?</summary>
+        <p>Yes. Fatigue, mood changes, poor sleep, weight change, hair thinning and irregular periods can all come from either one, and some people have both. TSH is part of the core menopause panel for that reason, and a fuller thyroid panel with free T4, free T3 and thyroid antibodies is often added when symptoms don't line up.</p>
+      </details>
+      <details>
         <summary>When in my cycle should menopause labs be drawn?</summary>
         <p>If you still have periods, FSH, LH and estradiol are drawn on day 2 to 5, counting the first day of bleeding as day 1. If periods are very irregular or have stopped, any day works. AMH can be drawn on any day.</p>
       </details>
       <details>
+        <summary>Do you prescribe hormone replacement therapy?</summary>
+        <p>No. We do not prescribe any medications, including hormone replacement therapy. We use natural products to support the underlying dysfunctions behind your symptoms, such as thyroid, blood sugar, adrenal and nutrient issues. If you're considering hormone therapy, your prescribing provider is the right person to talk to, and we're glad to work alongside them.</p>
+      </details>
+      <details>
         <summary>How much do menopause hormone labs cost?</summary>
-        <p>The core panel of FSH + LH, estradiol, AMH and TSH is $114.33. Single tests run from $6.18 for TSH to $54.59 for AMH. The blood draw fee is separate. We confirm the exact price with you before anything is ordered.</p>
+        <p>The core panel of FSH + LH, estradiol, AMH and TSH is $114.33. Single tests run from $6.18 for TSH to $54.59 for AMH. We often run it together with our full Systems Check panel ($216.30, 60+ markers) for a more complete picture. The blood draw fee is separate. We confirm the exact price with you before anything is ordered.</p>
       </details>
     </div>
   </div>
 </section>
 
+<!-- ─── OUR APPROACH ─── -->
+<section class="block" id="approach">
+  <div class="container">
+    <div class="approach-note">
+      <div class="badge"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#i-sprout"/></svg></div>
+      <div>
+        <h3>How We Support You Through It</h3>
+        <p>We do not prescribe medications of any kind, including hormone replacement therapy. Our care uses natural products to support the underlying dysfunctions your labs and history point to, such as thyroid, blood sugar, adrenal and nutrient issues that can make the transition harder than it needs to be.</p>
+        <p>If you're considering hormone therapy, that's a conversation for your prescribing provider. We're glad to work alongside them.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ─── CTA ─── -->
-<section class="block cta" id="schedule">
+<section class="block alt cta" id="schedule">
   <div class="container narrow">
     <span class="section-label">Wondering Where You Fit?</span>
     <h2 class="section-heading">Talk It Through With Us</h2>
@@ -654,7 +794,8 @@
             { "@type": "MedicalTest", "name": "Luteinizing hormone (LH)" },
             { "@type": "MedicalTest", "name": "Estradiol, LC-MS/MS" },
             { "@type": "MedicalTest", "name": "Anti-Müllerian hormone (AMH)" },
-            { "@type": "MedicalTest", "name": "Thyroid-stimulating hormone (TSH)" }
+            { "@type": "MedicalTest", "name": "Thyroid-stimulating hormone (TSH)" },
+            { "@type": "MedicalTest", "name": "DUTCH dried urine hormone test" }
           ]
         },
         { "@type": "MedicalCondition", "name": "Menopause", "code": { "@type": "MedicalCode", "code": "N95.1", "codingSystem": "ICD-10" } }
@@ -676,8 +817,10 @@
         { "@type": "Question", "name": "Can a blood test tell if I'm in perimenopause?", "acceptedAnswer": { "@type": "Answer", "text": "Not on its own. Perimenopause is mainly recognized by age, symptoms and changes in your cycle. FSH, estradiol and AMH add useful detail, but hormones swing so much in the transition that one result can look normal one month and high the next. Labs are most helpful under 45, when the picture is unclear, or as a baseline to track over time." } },
         { "@type": "Question", "name": "What FSH level means menopause?", "acceptedAnswer": { "@type": "Answer", "text": "An FSH consistently over 30 to 40 mIU/mL is the usual postmenopausal range. Over 25 on day 2 to 5 is common in late perimenopause. Menopause itself is defined as 12 months in a row without a period, so the calendar confirms it more than any single FSH value." } },
         { "@type": "Question", "name": "Why is my FSH normal if I have perimenopause symptoms?", "acceptedAnswer": { "@type": "Answer", "text": "FSH bounces up and down in early perimenopause, so a normal value on one day is common. A high estradiol early in the cycle can also push FSH down and hide the shift. AMH, which stays steady across the cycle, often fills in the picture when FSH looks normal." } },
+        { "@type": "Question", "name": "Can thyroid problems feel like perimenopause?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Fatigue, mood changes, poor sleep, weight change, hair thinning and irregular periods can all come from either one, and some people have both. TSH is part of the core menopause panel for that reason, and a fuller thyroid panel with free T4, free T3 and thyroid antibodies is often added when symptoms don't line up." } },
         { "@type": "Question", "name": "When in my cycle should menopause labs be drawn?", "acceptedAnswer": { "@type": "Answer", "text": "If you still have periods, FSH, LH and estradiol are drawn on day 2 to 5, counting the first day of bleeding as day 1. If periods are very irregular or have stopped, any day works. AMH can be drawn on any day." } },
-        { "@type": "Question", "name": "How much do menopause hormone labs cost?", "acceptedAnswer": { "@type": "Answer", "text": "The core panel of FSH + LH, estradiol, AMH and TSH is $114.33. Single tests run from $6.18 for TSH to $54.59 for AMH. The blood draw fee is separate. We confirm the exact price with you before anything is ordered." } }
+        { "@type": "Question", "name": "Do you prescribe hormone replacement therapy?", "acceptedAnswer": { "@type": "Answer", "text": "No. We do not prescribe any medications, including hormone replacement therapy. We use natural products to support the underlying dysfunctions behind your symptoms, such as thyroid, blood sugar, adrenal and nutrient issues. If you're considering hormone therapy, your prescribing provider is the right person to talk to, and we're glad to work alongside them." } },
+        { "@type": "Question", "name": "How much do menopause hormone labs cost?", "acceptedAnswer": { "@type": "Answer", "text": "The core panel of FSH + LH, estradiol, AMH and TSH is $114.33. Single tests run from $6.18 for TSH to $54.59 for AMH. We often run it together with our full Systems Check panel ($216.30, 60+ markers) for a more complete picture. The blood draw fee is separate. We confirm the exact price with you before anything is ordered." } }
       ]
     }
   ]
@@ -702,6 +845,6 @@
   })();
 </script>
   <script src="/assets/chat-init.js" defer></script>
-<script src="/assets/site.js?v=20261127c" defer></script>
+<script src="/assets/site.js?v=20261201a" defer></script>
 </body>
 </html>

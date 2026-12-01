@@ -54,6 +54,9 @@
 .mh-phone { display: inline-flex; align-items: center; color: var(--mh-gold-text); font-weight: 600; font-size: 0.95rem; text-decoration: none; white-space: nowrap; }
 .mh-phone:hover { color: var(--mh-gold-deep); }
 
+.mh-search { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin: 0 -8px 0 -12px; color: var(--mh-ink); border-radius: 999px; flex-shrink: 0; transition: color .2s, background .2s; }
+.mh-search:hover { color: var(--mh-gold-text); background: var(--mh-cream); }
+.mh-search .icon { width: 20px; height: 20px; }
 .mh-burger { display: none; width: 44px; height: 44px; padding: 10px; margin: 0 -10px 0 0; background: none; border: 0; cursor: pointer; flex-direction: column; justify-content: center; gap: 5px; }
 .mh-burger span { display: block; height: 2px; width: 24px; background: var(--mh-ink); border-radius: 2px; transition: transform .2s, opacity .2s; }
 .mh-burger[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
@@ -73,6 +76,7 @@
 @media (max-width: 1040px) {
   .mh-nav { display: none; }
   .mh-burger { display: flex; }
+  .mh-search { margin-left: auto; margin-right: -4px; }
 }
 @media (max-width: 480px) {
   .mh-header-inner { padding: 0 16px; gap: 12px; height: 64px; }
