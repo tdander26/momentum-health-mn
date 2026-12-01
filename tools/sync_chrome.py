@@ -13,7 +13,7 @@ and <!-- site-footer --> / <!-- /site-footer --> markers, plus links to
 import pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-VERSION = '20261127c'  # bump when site.css or site.js change
+VERSION = '20261201a'  # bump when site.css or site.js change
 
 LANDING = {'thyroid/index.html', 'hashimotos/index.html', 'hormones/index.html',
            'gut-health/index.html', 'free-consult/index.html', 'blood-work-analysis/index.html'}
@@ -67,3 +67,5 @@ def main():
 
 if __name__ == '__main__':
     main()
+    sys.dont_write_bytecode = True
+    import build_search_index; build_search_index.main()
