@@ -68,12 +68,12 @@
 .mh-menu li a { display: flex; align-items: center; padding: 12px 0; font-size: 0.95rem; text-transform: none; letter-spacing: 0; border-bottom: 1px solid var(--mh-border); }
 .mh-menu .mh-cta { margin-top: 18px; }
 
-@media (max-width: 1180px) {
-  .mh-links { gap: 18px; }
+@media (max-width: 1480px) {
+  .mh-links { gap: 14px; }
   .mh-links a { font-size: 0.8rem; letter-spacing: 0.04em; }
-  .mh-nav { gap: 20px; }
+  .mh-nav { gap: 16px; }
 }
-@media (max-width: 1040px) {
+@media (max-width: 1200px) {
   .mh-nav { display: none; }
   .mh-burger { display: flex; }
   .mh-search { margin-left: auto; margin-right: -4px; }
