@@ -2078,6 +2078,7 @@
     const btn = document.getElementById('cf-submit');
     const status = document.getElementById('cf-status');
     const ENDPOINT = 'https://momentum-booking.web.app/api/bot/contact';
+    const shownAt = Date.now(); // sent as `t` so the server can drop instant, scripted submits
     const say = (msg, kind) => { status.textContent = msg; status.className = 'cf-status' + (kind ? ' is-' + kind : ''); };
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
@@ -2089,6 +2090,7 @@
         return;
       }
       btn.disabled = true; btn.textContent = 'Sending...'; say('');
+      data.t = Date.now() - shownAt;
       try {
         const res = await fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
         const out = await res.json().catch(() => ({}));
