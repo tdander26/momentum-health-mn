@@ -314,6 +314,8 @@
       cursor: pointer; display: flex; justify-content: space-between; align-items: center;
       gap: 16px;
     }
+    button.faq-q { width: 100%; padding: 0; border: 0; background: none; font-family: inherit; line-height: inherit; text-align: left; }
+    button.faq-q:focus-visible { outline: 2px solid var(--gold-dark); outline-offset: 4px; border-radius: 4px; }
     .faq-q .faq-icon { color: var(--gold-text); font-size: 1.2rem; flex-shrink: 0; transition: transform 0.2s; }
     .faq-a { font-size: 0.95rem; color: var(--muted); line-height: 1.8; margin-top: 14px; display: none; }
     .faq-item.open .faq-a { display: block; }
@@ -385,13 +387,13 @@
   </script>
   <script src="/assets/track.js" defer></script>
   <link rel="stylesheet" href="/assets/icons.css" />
-  <link rel="stylesheet" href="/assets/site.css?v=20261201a" />
+  <link rel="stylesheet" href="/assets/site.css?v=20261207a" />
 </head>
 <body>
 
 <!-- ─── TOP BAR ─── -->
 <div class="top-bar">
-  <p><svg class="icon icon-lead" aria-hidden="true"><use href="/assets/icons.svg#i-map-pin"/></svg>Elk River, MN &nbsp;·&nbsp; Now Accepting New Patients &nbsp;·&nbsp; <a href="sms:+17637609176&body=I'd like to schedule a free consultation.">Text us: (763) 760-9176</a></p>
+  <p><svg class="icon icon-lead" aria-hidden="true"><use href="/assets/icons.svg#i-map-pin"/></svg>Elk River, MN &nbsp;·&nbsp; Now Accepting New Patients &nbsp;·&nbsp; <a href="sms:+17637609176?&body=I'd like to schedule a free consultation.">Text us: (763) 760-9176</a></p>
 </div>
 
 <!-- ─── NAV ─── -->
@@ -423,7 +425,7 @@
     </p>
     <div class="hero-ctas">
       <a href="#schedule" class="btn btn-gold">Schedule My Free Consultation</a>
-      <a href="sms:+17637609176&body=I'd like to talk about my thyroid." class="btn btn-outline">Text Us Instead</a>
+      <a href="sms:+17637609176?&body=I'd like to talk about my thyroid." class="btn btn-outline">Text Us Instead</a>
     </div>
     <div class="hero-trust">
       <span>Functional thyroid panel</span>
@@ -638,45 +640,45 @@
     </div>
     <div class="faq-list">
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           My thyroid labs came back "normal." Why do I still feel awful?
-          <span class="faq-icon">+</span>
-        </div>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
         <div class="faq-a">Because "normal" on a standard panel often isn't normal at all. Most offices run TSH (sometimes T4) and compare your result to a wide pathological range. We use functional ranges and a full panel — TSH, free T4, free T3, reverse T3, and antibodies — to catch the dysfunction long before it becomes a disease. If you feel terrible, there's almost always a reason on a functional panel.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           Do you treat Hashimoto's?
-          <span class="faq-icon">+</span>
-        </div>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
         <div class="faq-a">Yes. Hashimoto's is one of the most common drivers we see. We look at the autoimmune piece (TPO and TG antibodies), the triggers feeding it (gut health, infections, food sensitivities, stress, blood sugar), and the conversion piece — then build a plan around your specific pattern. A lot of patients see antibody numbers come down significantly as the upstream drivers are addressed. <a href="/hashimotos/" style="color:var(--gold-text); font-weight:600;">See our Hashimoto's-specific page &rarr;</a></div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           Can I still take my thyroid medication while working with you?
-          <span class="faq-icon">+</span>
-        </div>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
         <div class="faq-a">Absolutely. We don't prescribe or change your medication — that stays between you and your prescribing doctor. What we do is address the underlying drivers so the medication has a chance to actually work, and so the thyroid has the support it needs from the rest of your body (gut, liver, adrenals, blood sugar).</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           Do you take insurance?
-          <span class="faq-icon">+</span>
-        </div>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
         <div class="faq-a">We do not take insurance. We provide a superbill so your insurance company can reimburse you directly depending on your benefits, and we accept HSA and FSA. Our rates are time-based — not driven by an insurance menu — which means everything we do together is because it's what we genuinely believe is best for you.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           Do I need blood work before my first visit?
-          <span class="faq-icon">+</span>
-        </div>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
         <div class="faq-a">It helps, but it's not required. We can often move forward without it depending on your situation and budget, and decide together during your first visit whether a functional thyroid panel makes sense for you.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           Are you accepting new thyroid patients?
-          <span class="faq-icon">+</span>
-        </div>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
         <div class="faq-a">Yes. We see thyroid patients from Elk River, Otsego, Zimmerman, Rogers, and the surrounding Sherburne County area. Start with a free phone consultation so we can hear your story and confirm we're the right fit before you book a full visit.</div>
       </div>
     </div>
@@ -702,7 +704,7 @@
       <div class="schedule-alt">
         <p>Prefer to reach out directly?</p>
         <p>
-          <svg class="icon icon-lead" aria-hidden="true"><use href="/assets/icons.svg#i-message-square-text"/></svg><a href="sms:+17637609176&body=I'd like to schedule a free consultation.">Text (763) 760-9176</a>
+          <svg class="icon icon-lead" aria-hidden="true"><use href="/assets/icons.svg#i-message-square-text"/></svg><a href="sms:+17637609176?&body=I'd like to schedule a free consultation.">Text (763) 760-9176</a>
           &nbsp;·&nbsp;
           <svg class="icon icon-lead" aria-hidden="true"><use href="/assets/icons.svg#i-mail"/></svg><a href="mailto:office@momentumhealthwellnessmn.com">office@momentumhealthwellnessmn.com</a>
         </p>
@@ -761,7 +763,7 @@
       </div>
     </div>
     <p class="mh-footer-legal">Dr. Todd Anderson and Dr. Anna Payne are licensed Chiropractic Doctors and Applied Kinesiologists in the State of Minnesota. Information on this website is for general education only. It is not medical advice and does not create a doctor-patient relationship. These statements have not been evaluated by the Food and Drug Administration. If you have or suspect a medical problem, contact your health care provider promptly.</p>
-    <p class="mh-footer-copy">© 2026 Momentum Health &amp; Wellness Minnesota</p>
+    <p class="mh-footer-copy">© 2026 Momentum Health &amp; Wellness Minnesota &nbsp;·&nbsp; <a href="/privacy/">Privacy Policy</a></p>
   </div>
 </footer>
 <!-- /site-footer -->
@@ -774,7 +776,7 @@
 <script>
   function toggleFaq(el) {
     const item = el.parentElement;
-    item.classList.toggle('open');
+    el.setAttribute('aria-expanded', item.classList.toggle('open') ? 'true' : 'false');
   }
 </script>
 
@@ -821,6 +823,6 @@
 }
 </script>
   <script src="/assets/chat-init.js" defer></script>
-<script src="/assets/site.js?v=20261201a" defer></script>
+<script src="/assets/site.js?v=20261207a" defer></script>
 </body>
 </html>
