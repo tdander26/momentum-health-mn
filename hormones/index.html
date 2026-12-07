@@ -341,6 +341,8 @@
       cursor: pointer; display: flex; justify-content: space-between; align-items: center;
       gap: 16px;
     }
+    button.faq-q { width: 100%; padding: 0; border: 0; background: none; font-family: inherit; line-height: inherit; text-align: left; }
+    button.faq-q:focus-visible { outline: 2px solid var(--gold-dark); outline-offset: 4px; border-radius: 4px; }
     .faq-q .faq-icon { color: var(--gold-text); font-size: 1.2rem; flex-shrink: 0; transition: transform 0.2s; }
     .faq-a { font-size: 0.95rem; color: var(--muted); line-height: 1.8; margin-top: 14px; display: none; }
     .faq-item.open .faq-a { display: block; }
@@ -412,13 +414,13 @@
   </script>
   <script src="/assets/track.js" defer></script>
   <link rel="stylesheet" href="/assets/icons.css" />
-  <link rel="stylesheet" href="/assets/site.css?v=20261201a" />
+  <link rel="stylesheet" href="/assets/site.css?v=20261207a" />
 </head>
 <body>
 
 <!-- ─── TOP BAR ─── -->
 <div class="top-bar">
-  <p><svg class="icon icon-lead" aria-hidden="true"><use href="/assets/icons.svg#i-map-pin"/></svg>Elk River, MN &nbsp;·&nbsp; Now Accepting New Patients &nbsp;·&nbsp; <a href="sms:+17637609176&body=I'd like to schedule a free consultation.">Text us: (763) 760-9176</a></p>
+  <p><svg class="icon icon-lead" aria-hidden="true"><use href="/assets/icons.svg#i-map-pin"/></svg>Elk River, MN &nbsp;·&nbsp; Now Accepting New Patients &nbsp;·&nbsp; <a href="sms:+17637609176?&body=I'd like to schedule a free consultation.">Text us: (763) 760-9176</a></p>
 </div>
 
 <!-- ─── NAV ─── -->
@@ -449,7 +451,7 @@
     </p>
     <div class="hero-ctas">
       <a href="#schedule" class="btn btn-gold">Schedule My Free Consultation</a>
-      <a href="sms:+17637609176&body=I'd like to talk about my hormones." class="btn btn-outline">Text Us Instead</a>
+      <a href="sms:+17637609176?&body=I'd like to talk about my hormones." class="btn btn-outline">Text Us Instead</a>
     </div>
     <div class="hero-trust">
       <span>DUTCH &amp; comprehensive panels</span>
@@ -669,45 +671,45 @@
     </div>
     <div class="faq-list">
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           Do you prescribe hormone replacement therapy (HRT)?
-          <span class="faq-icon">+</span>
-        </div>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
         <div class="faq-a">No &mdash; we don't prescribe, including HRT. What we do is the full picture: testing, finding the actual driver, and supporting the body's own hormone production and clearance. If HRT is the right move for you, we'll happily coordinate with the prescribing doctor and our work usually makes HRT work better when it's used.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           What's DUTCH testing and do I need it?
-          <span class="faq-icon">+</span>
-        </div>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
         <div class="faq-a">DUTCH is dried-urine hormone testing that shows not just your hormone <em>levels</em> but how you're <em>metabolizing</em> them &mdash; the part most blood panels miss. It's especially useful for perimenopause, persistent PMS, and stubborn estrogen-dominant patterns. We'll discuss whether it's worth running for your specific case.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           Is it perimenopause or something else?
-          <span class="faq-icon">+</span>
-        </div>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
         <div class="faq-a">Both are common. Many "perimenopause" symptoms have a non-hormone driver underneath &mdash; thyroid, gut, adrenals, blood sugar. We test to separate the two so you're treating the right thing instead of the obvious one.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           Do you treat PCOS?
-          <span class="faq-icon">+</span>
-        </div>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
         <div class="faq-a">Yes. PCOS almost always has an insulin / blood-sugar component, plus inflammation, gut, and androgen pieces. We map yours and build a plan around the drivers, not just the cycle.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           Do you take insurance?
-          <span class="faq-icon">+</span>
-        </div>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
         <div class="faq-a">We do not take insurance. We provide a superbill so your insurance can reimburse you directly depending on your benefits, and we accept HSA and FSA. Our rates are time-based, which means we do what's actually best for you &mdash; not what an insurance menu allows.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           Are you accepting new hormone patients?
-          <span class="faq-icon">+</span>
-        </div>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
         <div class="faq-a">Yes. We see patients from Elk River, Otsego, Zimmerman, Rogers, and the surrounding Sherburne County area. Start with a free phone consultation so we can hear your story and confirm we're the right fit.</div>
       </div>
     </div>
@@ -733,7 +735,7 @@
       <div class="schedule-alt">
         <p>Prefer to reach out directly?</p>
         <p>
-          <svg class="icon icon-lead" aria-hidden="true"><use href="/assets/icons.svg#i-message-square-text"/></svg><a href="sms:+17637609176&body=I'd like to schedule a free consultation.">Text (763) 760-9176</a>
+          <svg class="icon icon-lead" aria-hidden="true"><use href="/assets/icons.svg#i-message-square-text"/></svg><a href="sms:+17637609176?&body=I'd like to schedule a free consultation.">Text (763) 760-9176</a>
           &nbsp;·&nbsp;
           <svg class="icon icon-lead" aria-hidden="true"><use href="/assets/icons.svg#i-mail"/></svg><a href="mailto:office@momentumhealthwellnessmn.com">office@momentumhealthwellnessmn.com</a>
         </p>
@@ -792,7 +794,7 @@
       </div>
     </div>
     <p class="mh-footer-legal">Dr. Todd Anderson and Dr. Anna Payne are licensed Chiropractic Doctors and Applied Kinesiologists in the State of Minnesota. Information on this website is for general education only. It is not medical advice and does not create a doctor-patient relationship. These statements have not been evaluated by the Food and Drug Administration. If you have or suspect a medical problem, contact your health care provider promptly.</p>
-    <p class="mh-footer-copy">© 2026 Momentum Health &amp; Wellness Minnesota</p>
+    <p class="mh-footer-copy">© 2026 Momentum Health &amp; Wellness Minnesota &nbsp;·&nbsp; <a href="/privacy/">Privacy Policy</a></p>
   </div>
 </footer>
 <!-- /site-footer -->
@@ -805,7 +807,7 @@
 <script>
   function toggleFaq(el) {
     const item = el.parentElement;
-    item.classList.toggle('open');
+    el.setAttribute('aria-expanded', item.classList.toggle('open') ? 'true' : 'false');
   }
 </script>
 
@@ -870,6 +872,6 @@
 }
 </script>
   <script src="/assets/chat-init.js" defer></script>
-<script src="/assets/site.js?v=20261201a" defer></script>
+<script src="/assets/site.js?v=20261207a" defer></script>
 </body>
 </html>

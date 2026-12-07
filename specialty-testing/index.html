@@ -312,6 +312,8 @@
       cursor: pointer; display: flex; justify-content: space-between; align-items: center;
       gap: 16px;
     }
+    button.faq-q { width: 100%; padding: 0; border: 0; background: none; font-family: inherit; line-height: inherit; text-align: left; }
+    button.faq-q:focus-visible { outline: 2px solid var(--gold-dark); outline-offset: 4px; border-radius: 4px; }
     .faq-q .faq-icon { color: var(--gold-text); font-size: 1.2rem; flex-shrink: 0; transition: transform 0.2s; }
     .faq-a { font-size: 0.95rem; color: var(--muted); line-height: 1.8; margin-top: 14px; display: none; }
     .faq-item.open .faq-a { display: block; }
@@ -374,7 +376,7 @@
     }
   </style>
   <link rel="stylesheet" href="/assets/icons.css" />
-  <link rel="stylesheet" href="/assets/site.css?v=20261201a" />
+  <link rel="stylesheet" href="/assets/site.css?v=20261207a" />
 </head>
 <body>
 
@@ -434,7 +436,7 @@
     </p>
     <div class="hero-ctas">
       <a href="#schedule" class="btn btn-gold">Ask About Testing</a>
-      <a href="sms:+17637609176&body=I'd like to ask about specialty testing." class="btn btn-outline">Text Us Instead</a>
+      <a href="sms:+17637609176?&body=I'd like to ask about specialty testing." class="btn btn-outline">Text Us Instead</a>
     </div>
     <div class="hero-trust">
       <span>Gut, mold, histamine, hormones</span>
@@ -554,45 +556,45 @@
     </div>
     <div class="faq-list">
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           Do I need blood work before specialty testing?
-          <span class="faq-icon">+</span>
-        </div>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
         <div class="faq-a">Usually, yes. Blood work is our starting point for a reason. It covers a lot of ground in one draw. Specialty testing works best when it's aimed at something blood work, your symptoms, or your history already pointed to.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           Which specialty test is right for me?
-          <span class="faq-icon">+</span>
-        </div>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
         <div class="faq-a">That depends on what is going on. Bloating, irregular bowel movements, or food sensitivities usually point toward gut testing. Fatigue and brain fog that started after a move or a water leak usually point toward mold testing. Flushing, hives, headaches, or a racing heart usually point toward histamine and mast cell testing. Fatigue, weight gain, mood swings, or sleep issues usually point toward DUTCH hormone testing. We'll walk through your picture with you and order what actually fits.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           How much does specialty testing cost?
-          <span class="faq-icon">+</span>
-        </div>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
         <div class="faq-a">It depends on the panel, so we don't post a flat price here. We'll confirm the exact cost with you before anything gets ordered. You'll always know the number before you commit.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           Do you order all four tests at once?
-          <span class="faq-icon">+</span>
-        </div>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
         <div class="faq-a">No. Specialty testing is targeted, not a shotgun. We order based on what your blood work, symptoms, and history point to. Sometimes that's one test. Occasionally two. Never the whole list just to see.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           Do you take insurance for specialty testing?
-          <span class="faq-icon">+</span>
-        </div>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
         <div class="faq-a">We don't bill insurance directly. We provide a superbill you can submit for possible reimbursement depending on your benefits, and we accept HSA and FSA.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           Do I have to be an existing patient to order specialty testing?
-          <span class="faq-icon">+</span>
-        </div>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
         <div class="faq-a">Usually we get here after we've already looked at your blood work, symptoms, and history together. If you're brand new, we'll typically start with a visit and comprehensive blood work first, then add specialty testing if something points that way.</div>
       </div>
     </div>
@@ -618,7 +620,7 @@
       <div class="schedule-alt">
         <p>Prefer to reach out directly?</p>
         <p>
-          <svg class="icon icon-lead" aria-hidden="true"><use href="/assets/icons.svg#i-message-square-text"/></svg><a href="sms:+17637609176&body=I'd like to ask about specialty testing.">Text (763) 760-9176</a>
+          <svg class="icon icon-lead" aria-hidden="true"><use href="/assets/icons.svg#i-message-square-text"/></svg><a href="sms:+17637609176?&body=I'd like to ask about specialty testing.">Text (763) 760-9176</a>
           &nbsp;&middot;&nbsp;
           <svg class="icon icon-lead" aria-hidden="true"><use href="/assets/icons.svg#i-mail"/></svg><a href="mailto:office@momentumhealthwellnessmn.com">office@momentumhealthwellnessmn.com</a>
         </p>
@@ -676,7 +678,7 @@
       </div>
     </div>
     <p class="mh-footer-legal">Dr. Todd Anderson and Dr. Anna Payne are licensed Chiropractic Doctors and Applied Kinesiologists in the State of Minnesota. Information on this website is for general education only. It is not medical advice and does not create a doctor-patient relationship. These statements have not been evaluated by the Food and Drug Administration. If you have or suspect a medical problem, contact your health care provider promptly.</p>
-    <p class="mh-footer-copy">© 2026 Momentum Health &amp; Wellness Minnesota</p>
+    <p class="mh-footer-copy">© 2026 Momentum Health &amp; Wellness Minnesota &nbsp;·&nbsp; <a href="/privacy/">Privacy Policy</a></p>
   </div>
 </footer>
 <!-- /site-footer -->
@@ -689,7 +691,7 @@
 <script>
   function toggleFaq(el) {
     const item = el.parentElement;
-    item.classList.toggle('open');
+    el.setAttribute('aria-expanded', item.classList.toggle('open') ? 'true' : 'false');
   }
 </script>
 
@@ -757,6 +759,6 @@
 </script>
 
   <script src="/assets/chat-init.js" defer></script>
-<script src="/assets/site.js?v=20261201a" defer></script>
+<script src="/assets/site.js?v=20261207a" defer></script>
 </body>
 </html>
