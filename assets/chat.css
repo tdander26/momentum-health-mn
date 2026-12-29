@@ -605,3 +605,23 @@
 @media (max-width: 720px) {
 	body:has(.sticky-cta) .mchat-bubble { bottom: 68px; }
 }
+
+/* Guard against host-site theme styles when the widget is embedded elsewhere
+   (e.g. drtoddanderson.com's WordPress theme uppercases and spaces out every
+   button). */
+.mchat-panel button,
+.mchat-panel input,
+.mchat-panel a,
+.mchat-bubble {
+	text-transform: none;
+}
+.mchat-panel .mchat-quick-reply,
+.mchat-panel .mchat-slot,
+.mchat-panel .mchat-cta,
+.mchat-panel input {
+	letter-spacing: normal;
+}
+.mchat-panel .mchat-send,
+.mchat-bubble {
+	letter-spacing: 0.2px;
+}
