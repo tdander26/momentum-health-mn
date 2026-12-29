@@ -3,6 +3,8 @@
  *
  * Drop ONE line before </body> on any page to add the assistant:
  *     <script src="/assets/chat-init.js" defer></script>
+ * On another site, use the full URL:
+ *     <script src="https://momentumhealthwellnessmn.com/assets/chat-init.js" defer></script>
  *
  * This file holds all the editable copy/config in one place, then pulls in
  * chat.css + chat.js. It is additive — it renders a floating bubble and
@@ -17,6 +19,18 @@
   'use strict';
   if (window.__momentumChatLoaded) return;
   window.__momentumChatLoaded = true;
+
+  // Where this file was loaded from, so the widget also works when embedded on
+  // another site (e.g. drtoddanderson.com loads it from this domain). '' when
+  // it runs on momentumhealthwellnessmn.com itself.
+  var BASE = '';
+  try {
+    var me = document.currentScript && document.currentScript.src;
+    if (me) {
+      var u = new URL(me, location.href);
+      if (u.origin !== location.origin) BASE = u.origin;
+    }
+  } catch (e) { BASE = ''; }
 
   // ---- Config (edit freely) -------------------------------------------------
   window.MomentumChat = {
@@ -33,7 +47,7 @@
     // Bubble + panel.
     buttonLabel: 'Chat',
     panelTitle: 'Momentum Assistant',
-    avatarUrl: '/favicon.svg', // gold "M" brand mark
+    avatarUrl: BASE + '/favicon.svg', // gold "M" brand mark
 
     // First message the assistant shows when the panel opens. Swapped for an
     // after-hours variant below when the office is closed.
@@ -89,16 +103,16 @@
   })();
 
   // ---- Inject styles + widget ----------------------------------------------
-  var v = '20261127b'; // bump to bust cache after edits
+  var v = '20261228a'; // bump to bust cache after edits
   function mount() {
     if (window.__momentumChatMounted) return;
     window.__momentumChatMounted = true;
     var css = document.createElement('link');
     css.rel = 'stylesheet';
-    css.href = '/assets/chat.css?v=' + v;
+    css.href = BASE + '/assets/chat.css?v=' + v;
     document.head.appendChild(css);
     var js = document.createElement('script');
-    js.src = '/assets/chat.js?v=' + v;
+    js.src = BASE + '/assets/chat.js?v=' + v;
     js.defer = true;
     (document.body || document.documentElement).appendChild(js);
   }
