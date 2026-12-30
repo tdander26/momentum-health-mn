@@ -64,9 +64,11 @@
       { label: 'Do you take insurance?', message: 'Do you take insurance?' }
     ],
 
-    // Little attention nudge that pops next to the bubble after a delay.
-    popoutText: 'Questions? Chat with us →',
-    popoutDelay: 12, // seconds; set 0 to disable
+    // Speech-bubble nudge next to the Chat button. Off: it covered page text
+    // on phones. The button draws attention with a soft gold ring instead
+    // (see .mchat-bubble::after in chat.css). Set text + delay to bring it back.
+    popoutText: '',
+    popoutDelay: 0, // seconds; 0 = off
 
     // Small print under the header.
     disclaimer: 'Automated assistant · not medical advice'
@@ -103,7 +105,7 @@
   })();
 
   // ---- Inject styles + widget ----------------------------------------------
-  var v = '20261228a'; // bump to bust cache after edits
+  var v = '20261229a'; // bump to bust cache after edits
   function mount() {
     if (window.__momentumChatMounted) return;
     window.__momentumChatMounted = true;
