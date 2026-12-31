@@ -104,8 +104,23 @@
     }
   })();
 
+  // ---- Remember a Google Ads click ID for this visit ------------------------
+  // Runs right away (before the widget loads) so a visitor who lands from an
+  // ad and then moves to another page still has the click ID when they book
+  // through the chat. chat.js adds it to the booking link (key mchat_ads_ids).
+  try {
+    var adsParams = new URLSearchParams(window.location.search);
+    var adsFound = {};
+    var adsAny = false;
+    ['gclid', 'gbraid', 'wbraid'].forEach(function (k) {
+      var val = adsParams.get(k);
+      if (val) { adsFound[k] = val; adsAny = true; }
+    });
+    if (adsAny) sessionStorage.setItem('mchat_ads_ids', JSON.stringify(adsFound));
+  } catch (e) { /* sessionStorage may be blocked */ }
+
   // ---- Inject styles + widget ----------------------------------------------
-  var v = '20261229a'; // bump to bust cache after edits
+  var v = '20261231a'; // bump to bust cache after edits
   function mount() {
     if (window.__momentumChatMounted) return;
     window.__momentumChatMounted = true;
