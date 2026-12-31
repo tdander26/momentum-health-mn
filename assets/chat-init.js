@@ -3,6 +3,8 @@
  *
  * Drop ONE line before </body> on any page to add the assistant:
  *     <script src="/assets/chat-init.js" defer></script>
+ * On another site, use the full URL:
+ *     <script src="https://momentumhealthwellnessmn.com/assets/chat-init.js" defer></script>
  *
  * This file holds all the editable copy/config in one place, then pulls in
  * chat.css + chat.js. It is additive — it renders a floating bubble and
@@ -17,6 +19,18 @@
   'use strict';
   if (window.__momentumChatLoaded) return;
   window.__momentumChatLoaded = true;
+
+  // Where this file was loaded from, so the widget also works when embedded on
+  // another site (e.g. drtoddanderson.com loads it from this domain). '' when
+  // it runs on momentumhealthwellnessmn.com itself.
+  var BASE = '';
+  try {
+    var me = document.currentScript && document.currentScript.src;
+    if (me) {
+      var u = new URL(me, location.href);
+      if (u.origin !== location.origin) BASE = u.origin;
+    }
+  } catch (e) { BASE = ''; }
 
   // ---- Config (edit freely) -------------------------------------------------
   window.MomentumChat = {
@@ -33,7 +47,7 @@
     // Bubble + panel.
     buttonLabel: 'Chat',
     panelTitle: 'Momentum Assistant',
-    avatarUrl: '/favicon.svg', // gold "M" brand mark
+    avatarUrl: BASE + '/favicon.svg', // gold "M" brand mark
 
     // First message the assistant shows when the panel opens. Swapped for an
     // after-hours variant below when the office is closed.
@@ -50,9 +64,11 @@
       { label: 'Do you take insurance?', message: 'Do you take insurance?' }
     ],
 
-    // Little attention nudge that pops next to the bubble after a delay.
-    popoutText: 'Questions? Chat with us →',
-    popoutDelay: 12, // seconds; set 0 to disable
+    // Speech-bubble nudge next to the Chat button. Off: it covered page text
+    // on phones. The button draws attention with a soft gold ring instead
+    // (see .mchat-bubble::after in chat.css). Set text + delay to bring it back.
+    popoutText: '',
+    popoutDelay: 0, // seconds; 0 = off
 
     // Small print under the header.
     disclaimer: 'Automated assistant · not medical advice'
@@ -88,17 +104,32 @@
     }
   })();
 
+  // ---- Remember a Google Ads click ID for this visit ------------------------
+  // Runs right away (before the widget loads) so a visitor who lands from an
+  // ad and then moves to another page still has the click ID when they book
+  // through the chat. chat.js adds it to the booking link (key mchat_ads_ids).
+  try {
+    var adsParams = new URLSearchParams(window.location.search);
+    var adsFound = {};
+    var adsAny = false;
+    ['gclid', 'gbraid', 'wbraid'].forEach(function (k) {
+      var val = adsParams.get(k);
+      if (val) { adsFound[k] = val; adsAny = true; }
+    });
+    if (adsAny) sessionStorage.setItem('mchat_ads_ids', JSON.stringify(adsFound));
+  } catch (e) { /* sessionStorage may be blocked */ }
+
   // ---- Inject styles + widget ----------------------------------------------
-  var v = '20261127b'; // bump to bust cache after edits
+  var v = '20261231a'; // bump to bust cache after edits
   function mount() {
     if (window.__momentumChatMounted) return;
     window.__momentumChatMounted = true;
     var css = document.createElement('link');
     css.rel = 'stylesheet';
-    css.href = '/assets/chat.css?v=' + v;
+    css.href = BASE + '/assets/chat.css?v=' + v;
     document.head.appendChild(css);
     var js = document.createElement('script');
-    js.src = '/assets/chat.js?v=' + v;
+    js.src = BASE + '/assets/chat.js?v=' + v;
     js.defer = true;
     (document.body || document.documentElement).appendChild(js);
   }
