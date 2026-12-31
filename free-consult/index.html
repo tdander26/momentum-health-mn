@@ -289,6 +289,8 @@
       cursor: pointer; display: flex; justify-content: space-between; align-items: center;
       gap: 16px;
     }
+    button.faq-q { width: 100%; padding: 0; border: 0; background: none; font-family: inherit; line-height: inherit; text-align: left; }
+    button.faq-q:focus-visible { outline: 2px solid var(--gold-dark); outline-offset: 4px; border-radius: 4px; }
     .faq-q .faq-icon { color: var(--gold-text); font-size: 1.2rem; flex-shrink: 0; transition: transform 0.2s; }
     .faq-a { font-size: 0.95rem; color: var(--muted); line-height: 1.8; margin-top: 14px; display: none; }
     .faq-item.open .faq-a { display: block; }
@@ -361,13 +363,13 @@
   </script>
   <script src="/assets/track.js" defer></script>
   <link rel="stylesheet" href="/assets/icons.css" />
-  <link rel="stylesheet" href="/assets/site.css?v=20261201a" />
+  <link rel="stylesheet" href="/assets/site.css?v=20261207a" />
 </head>
 <body>
 
 <!-- ─── TOP BAR ─── -->
 <div class="top-bar">
-  <p><svg class="icon icon-lead" aria-hidden="true"><use href="/assets/icons.svg#i-map-pin"/></svg>Elk River, MN &nbsp;·&nbsp; Now Accepting New Patients &nbsp;·&nbsp; <a href="sms:+17637609176&body=I'd like to schedule a free consultation.">Text us: (763) 760-9176</a></p>
+  <p><svg class="icon icon-lead" aria-hidden="true"><use href="/assets/icons.svg#i-map-pin"/></svg>Elk River, MN &nbsp;·&nbsp; Now Accepting New Patients &nbsp;·&nbsp; <a href="sms:+17637609176?&body=I'd like to schedule a free consultation.">Text us: (763) 760-9176</a></p>
 </div>
 
 <!-- ─── NAV ─── -->
@@ -399,7 +401,7 @@
     </p>
     <div class="hero-ctas">
       <a href="#schedule" class="btn btn-gold booking-popup" data-url="https://momentum-booking.web.app/?type=intro-call">Schedule My Free Consultation</a>
-      <a href="sms:+17637609176&body=I'd like to schedule a free consultation." class="btn btn-outline">Text Us Instead</a>
+      <a href="sms:+17637609176?&body=I'd like to schedule a free consultation." class="btn btn-outline">Text Us Instead</a>
     </div>
     <div class="hero-trust">
       <span>No obligation</span>
@@ -457,7 +459,7 @@
       <div class="schedule-alt">
         <p>Already sure you're ready to start? <a href="https://momentum-health.janeapp.com/#/discipline/1/treatment/1" target="_blank" rel="noopener">Book your first appointment directly</a>.</p>
         <p>
-          <svg class="icon icon-lead" aria-hidden="true"><use href="/assets/icons.svg#i-message-square-text"/></svg><a href="sms:+17637609176&body=I'd like to schedule a free consultation.">Text (763) 760-9176</a>
+          <svg class="icon icon-lead" aria-hidden="true"><use href="/assets/icons.svg#i-message-square-text"/></svg><a href="sms:+17637609176?&body=I'd like to schedule a free consultation.">Text (763) 760-9176</a>
           &nbsp;·&nbsp;
           <svg class="icon icon-lead" aria-hidden="true"><use href="/assets/icons.svg#i-mail"/></svg><a href="mailto:office@momentumhealthwellnessmn.com">office@momentumhealthwellnessmn.com</a>
         </p>
@@ -638,45 +640,45 @@
     </div>
     <div class="faq-list">
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           Is a consultation required before booking?
-          <span class="faq-icon">+</span>
-        </div>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
         <div class="faq-a">No — consultations are optional. If you have questions before deciding to schedule, this is the perfect opportunity to get them answered. There's no obligation to book; feel free to use the time however you need.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           Do you take insurance?
-          <span class="faq-icon">+</span>
-        </div>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
         <div class="faq-a">We do not take insurance. However, we do provide a superbill so your insurance company can reimburse you directly depending on your benefits. Our rates are time-based — not driven by an insurance menu — which means everything we do together is because it's what we genuinely believe is best for you. We also happily accept HSA and FSA accounts.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           Is blood work required before my first visit?
-          <span class="faq-icon">+</span>
-        </div>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
         <div class="faq-a">No. Blood work can help find the root cause of your problems, but the doctor can often move forward without it depending on your situation and budget. During your first visit, he'll discuss whether it makes sense for you.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           What conditions do you work with?
-          <span class="faq-icon">+</span>
-        </div>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
         <div class="faq-a">We work with a wide range of chronic conditions — thyroid dysfunction, gut issues (IBS, leaky gut, SIBO), hormonal imbalances, autoimmunity, chronic fatigue, chronic pain, fibromyalgia, insulin resistance, anxiety/depression, and more. If you've been told your labs are "normal" but still feel terrible, that's exactly who we help.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           How do you address nutritional issues?
-          <span class="faq-icon">+</span>
-        </div>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
         <div class="faq-a">The first visit is used to go through your full history and any existing blood work to develop a list of probable root issues. From there, we narrow the search and build a treatment plan specific to you — not a generic protocol.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           I need to get in as soon as possible. What are my options?
-          <span class="faq-icon">+</span>
-        </div>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
         <div class="faq-a">Priority appointments are available for new patients who can't wait. These earlier slots are available for an additional fee (roughly 1.5x the standard rate) for the duration of the wait time skipped, then revert to standard pricing.</div>
       </div>
     </div>
@@ -733,7 +735,7 @@
       </div>
     </div>
     <p class="mh-footer-legal">Dr. Todd Anderson and Dr. Anna Payne are licensed Chiropractic Doctors and Applied Kinesiologists in the State of Minnesota. Information on this website is for general education only. It is not medical advice and does not create a doctor-patient relationship. These statements have not been evaluated by the Food and Drug Administration. If you have or suspect a medical problem, contact your health care provider promptly.</p>
-    <p class="mh-footer-copy">© 2026 Momentum Health &amp; Wellness Minnesota</p>
+    <p class="mh-footer-copy">© 2026 Momentum Health &amp; Wellness Minnesota &nbsp;·&nbsp; <a href="/privacy/">Privacy Policy</a></p>
   </div>
 </footer>
 <!-- /site-footer -->
@@ -746,12 +748,12 @@
 <script>
   function toggleFaq(el) {
     const item = el.parentElement;
-    item.classList.toggle('open');
+    el.setAttribute('aria-expanded', item.classList.toggle('open') ? 'true' : 'false');
   }
 </script>
 
 <!-- Momentum booking widget loader -->
 <script src="https://momentum-booking.web.app/embed.js" async></script>
-<script src="/assets/site.js?v=20261201a" defer></script>
+<script src="/assets/site.js?v=20261207a" defer></script>
 </body>
 </html>

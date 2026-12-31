@@ -340,6 +340,8 @@
       cursor: pointer; display: flex; justify-content: space-between; align-items: center;
       gap: 16px;
     }
+    button.faq-q { width: 100%; padding: 0; border: 0; background: none; font-family: inherit; line-height: inherit; text-align: left; }
+    button.faq-q:focus-visible { outline: 2px solid var(--gold-dark); outline-offset: 4px; border-radius: 4px; }
     .faq-q .faq-icon { color: var(--gold-text); font-size: 1.2rem; flex-shrink: 0; transition: transform 0.2s; }
     .faq-a { font-size: 0.95rem; color: var(--muted); line-height: 1.8; margin-top: 14px; display: none; }
     .faq-item.open .faq-a { display: block; }
@@ -411,13 +413,13 @@
   </script>
   <script src="/assets/track.js" defer></script>
   <link rel="stylesheet" href="/assets/icons.css" />
-  <link rel="stylesheet" href="/assets/site.css?v=20261201a" />
+  <link rel="stylesheet" href="/assets/site.css?v=20261207a" />
 </head>
 <body>
 
 <!-- ─── TOP BAR ─── -->
 <div class="top-bar">
-  <p><svg class="icon icon-lead" aria-hidden="true"><use href="/assets/icons.svg#i-map-pin"/></svg>Elk River, MN &nbsp;·&nbsp; Now Accepting New Patients &nbsp;·&nbsp; <a href="sms:+17637609176&body=I'd like to schedule a free consultation.">Text us: (763) 760-9176</a></p>
+  <p><svg class="icon icon-lead" aria-hidden="true"><use href="/assets/icons.svg#i-map-pin"/></svg>Elk River, MN &nbsp;·&nbsp; Now Accepting New Patients &nbsp;·&nbsp; <a href="sms:+17637609176?&body=I'd like to schedule a free consultation.">Text us: (763) 760-9176</a></p>
 </div>
 
 <!-- ─── NAV ─── -->
@@ -448,7 +450,7 @@
     </p>
     <div class="hero-ctas">
       <a href="#schedule" class="btn btn-gold">Schedule My Free Consultation</a>
-      <a href="sms:+17637609176&body=I'd like to talk about my gut." class="btn btn-outline">Text Us Instead</a>
+      <a href="sms:+17637609176?&body=I'd like to talk about my gut." class="btn btn-outline">Text Us Instead</a>
     </div>
     <div class="hero-trust">
       <span>Comprehensive stool &amp; SIBO testing</span>
@@ -668,45 +670,45 @@
     </div>
     <div class="faq-list">
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           Do you do stool testing?
-          <span class="faq-icon">+</span>
-        </div>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
         <div class="faq-a">Yes &mdash; we use comprehensive functional stool testing that goes far beyond what conventional labs offer. It looks at digestion, absorption, inflammation, microbiome diversity, opportunistic bacteria, parasites, and yeast. It's one of the most useful tests we run when the gut is the suspected driver.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           Is this SIBO? IBS? Leaky gut? Something else?
-          <span class="faq-icon">+</span>
-        </div>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
         <div class="faq-a">They overlap and often go together. IBS is a label for the symptoms (bloating, cramping, irregular bowels). SIBO and dysbiosis are common <em>drivers</em> of those symptoms. "Leaky gut" describes a barrier problem that usually has its own driver underneath. We test to figure out which combination is actually yours, instead of guessing.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           Do I need to be off my probiotics before testing?
-          <span class="faq-icon">+</span>
-        </div>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
         <div class="faq-a">Generally yes, briefly &mdash; specific protocols vary by test. We'll walk you through exactly what to pause and for how long when we order it, so the result is actually useful.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           Do you take insurance?
-          <span class="faq-icon">+</span>
-        </div>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
         <div class="faq-a">We do not take insurance. We provide a superbill so your insurance company can reimburse you directly depending on your benefits, and we accept HSA and FSA. Our rates are time-based &mdash; not driven by an insurance menu &mdash; which means everything we do together is because it's what we genuinely believe is best for you.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           Will I have to be on a restrictive diet forever?
-          <span class="faq-icon">+</span>
-        </div>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
         <div class="faq-a">Almost never. Short-term, targeted dietary changes are common while we treat the driver. Long-term, the goal is to be <em>less</em> restricted than when you started &mdash; because the underlying problem is fixed.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        <button type="button" class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           Are you accepting new gut-health patients?
-          <span class="faq-icon">+</span>
-        </div>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
         <div class="faq-a">Yes. We see patients from Elk River, Otsego, Zimmerman, Rogers, and the surrounding Sherburne County area. Start with a free phone consultation so we can hear your story and confirm we're the right fit before you book a full visit.</div>
       </div>
     </div>
@@ -732,7 +734,7 @@
       <div class="schedule-alt">
         <p>Prefer to reach out directly?</p>
         <p>
-          <svg class="icon icon-lead" aria-hidden="true"><use href="/assets/icons.svg#i-message-square-text"/></svg><a href="sms:+17637609176&body=I'd like to schedule a free consultation.">Text (763) 760-9176</a>
+          <svg class="icon icon-lead" aria-hidden="true"><use href="/assets/icons.svg#i-message-square-text"/></svg><a href="sms:+17637609176?&body=I'd like to schedule a free consultation.">Text (763) 760-9176</a>
           &nbsp;·&nbsp;
           <svg class="icon icon-lead" aria-hidden="true"><use href="/assets/icons.svg#i-mail"/></svg><a href="mailto:office@momentumhealthwellnessmn.com">office@momentumhealthwellnessmn.com</a>
         </p>
@@ -791,7 +793,7 @@
       </div>
     </div>
     <p class="mh-footer-legal">Dr. Todd Anderson and Dr. Anna Payne are licensed Chiropractic Doctors and Applied Kinesiologists in the State of Minnesota. Information on this website is for general education only. It is not medical advice and does not create a doctor-patient relationship. These statements have not been evaluated by the Food and Drug Administration. If you have or suspect a medical problem, contact your health care provider promptly.</p>
-    <p class="mh-footer-copy">© 2026 Momentum Health &amp; Wellness Minnesota</p>
+    <p class="mh-footer-copy">© 2026 Momentum Health &amp; Wellness Minnesota &nbsp;·&nbsp; <a href="/privacy/">Privacy Policy</a></p>
   </div>
 </footer>
 <!-- /site-footer -->
@@ -804,7 +806,7 @@
 <script>
   function toggleFaq(el) {
     const item = el.parentElement;
-    item.classList.toggle('open');
+    el.setAttribute('aria-expanded', item.classList.toggle('open') ? 'true' : 'false');
   }
 </script>
 
@@ -869,6 +871,6 @@
 }
 </script>
   <script src="/assets/chat-init.js" defer></script>
-<script src="/assets/site.js?v=20261201a" defer></script>
+<script src="/assets/site.js?v=20261207a" defer></script>
 </body>
 </html>

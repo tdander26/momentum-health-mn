@@ -47,6 +47,36 @@
 	transition: transform 0.2s ease, box-shadow 0.2s ease, padding 0.2s ease;
 }
 
+/* Subtle attention cue: a soft gold ring pulses out from the Chat button a
+   few times after the page settles, then stops. Replaces the old "Questions?
+   Chat with us" speech bubble, which covered page text on phones. */
+.mchat-bubble::after {
+	content: '';
+	position: absolute;
+	inset: -1px;
+	border-radius: inherit;
+	box-shadow: 0 0 0 0 rgba(201, 168, 76, 0.55);
+	pointer-events: none;
+	animation: mchat-ring 2.4s ease-out 4s 3;
+}
+
+.mchat-bubble.mchat-bubble-open::after {
+	animation: none;
+}
+
+@keyframes mchat-ring {
+	0% { box-shadow: 0 0 0 0 rgba(201, 168, 76, 0.55); }
+	70% { box-shadow: 0 0 0 12px rgba(201, 168, 76, 0); }
+	100% { box-shadow: 0 0 0 0 rgba(201, 168, 76, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.mchat-bubble::after {
+		animation: none;
+		box-shadow: 0 0 0 3px rgba(201, 168, 76, 0.35);
+	}
+}
+
 .mchat-bubble:hover {
 	transform: translateY(-2px);
 	box-shadow: var(--mchat-shadow-lg);
@@ -604,4 +634,24 @@
    above it so the bubble never covers the CTA text (and vice versa). */
 @media (max-width: 720px) {
 	body:has(.sticky-cta) .mchat-bubble { bottom: 68px; }
+}
+
+/* Guard against host-site theme styles when the widget is embedded elsewhere
+   (e.g. drtoddanderson.com's WordPress theme uppercases and spaces out every
+   button). */
+.mchat-panel button,
+.mchat-panel input,
+.mchat-panel a,
+.mchat-bubble {
+	text-transform: none;
+}
+.mchat-panel .mchat-quick-reply,
+.mchat-panel .mchat-slot,
+.mchat-panel .mchat-cta,
+.mchat-panel input {
+	letter-spacing: normal;
+}
+.mchat-panel .mchat-send,
+.mchat-bubble {
+	letter-spacing: 0.2px;
 }
