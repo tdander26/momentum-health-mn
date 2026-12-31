@@ -376,6 +376,61 @@
 		scrollLogToBottom();
 	}
 
+	// ---- Google Ads click IDs → booking link -------------------------------
+	// The booking page runs on another domain (momentum-booking.web.app), so
+	// it can't see an ad click that landed here. Pass the click ID along so
+	// its Google Ads tag can attribute the conversion and the booking record
+	// keeps it (the booking app reads gclid/gbraid/wbraid and hostPage from
+	// its URL). Sources, in order: this page's URL, an ID chat-init.js
+	// remembered from an earlier page this visit, then Google's _gcl_aw cookie.
+	var ADS_KEYS = ['gclid', 'gbraid', 'wbraid'];
+	var ADS_STORE = 'mchat_ads_ids';
+
+	function gclidFromCookie() {
+		try {
+			var m = document.cookie.match(/(?:^|;\s*)_gcl_aw=([^;]+)/);
+			if (!m) return '';
+			// Format: GCL.<timestamp>.<gclid>
+			var parts = decodeURIComponent(m[1]).split('.');
+			return parts.length >= 3 ? parts.slice(2).join('.') : '';
+		} catch (e) { return ''; }
+	}
+
+	function adsClickIds() {
+		var ids = {};
+		try {
+			var params = new URLSearchParams(window.location.search);
+			ADS_KEYS.forEach(function (k) { var v = params.get(k); if (v) ids[k] = v; });
+			if (!Object.keys(ids).length) {
+				var saved = JSON.parse(sessionStorage.getItem(ADS_STORE) || '{}');
+				ADS_KEYS.forEach(function (k) { if (saved[k]) ids[k] = String(saved[k]); });
+			}
+		} catch (e) { /* ignore */ }
+		if (!ids.gclid && !ids.gbraid && !ids.wbraid) {
+			var c = gclidFromCookie();
+			if (c) ids.gclid = c;
+		}
+		return ids;
+	}
+
+	function withTrackingParams(rawUrl) {
+		try {
+			var u = new URL(rawUrl, window.location.href);
+			var ids = adsClickIds();
+			ADS_KEYS.forEach(function (k) {
+				if (ids[k] && !u.searchParams.get(k)) u.searchParams.set(k, ids[k]);
+			});
+			// Which page the booking came from: origin + path only, never the
+			// query string or hash.
+			if (!u.searchParams.get('hostPage')) {
+				u.searchParams.set('hostPage', window.location.origin + window.location.pathname);
+			}
+			return u.toString();
+		} catch (e) {
+			return rawUrl;
+		}
+	}
+
 	function chooseSlot(slot) {
 		fetch(MomentumChat.restUrl + 'booking-link', {
 			method: 'POST',
@@ -386,7 +441,7 @@
 			.then(function (data) {
 				if (data.url) {
 					addMessage('assistant', "Perfect — " + slot.label + ". One last step:");
-					var link = el('a', { href: data.url, target: '_blank', rel: 'noopener', class: 'mchat-cta' });
+					var link = el('a', { href: withTrackingParams(data.url), target: '_blank', rel: 'noopener', class: 'mchat-cta' });
 					link.innerHTML = 'Confirm appointment <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>';
 					link.addEventListener('click', function () { track('booking_click'); });
 					log.appendChild(link);
