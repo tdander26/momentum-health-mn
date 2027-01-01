@@ -302,3 +302,18 @@ Every section opens with a small uppercase section label in `--gold-text`, then 
 - [ ] Radius is 4, 6, 12 or 999px
 - [ ] Body text at least 0.95rem; nothing under 0.8rem
 - [ ] Checked at 390px wide
+
+---
+
+## 9. Home page design (January 2027)
+
+The home page was redesigned to drop the "template" look: eyebrow + heading + short gold rule on every section, centered headers, icon-badge card grids, 01/02/03 numbered cards, fade-in-on-scroll, uppercase gold buttons, and stock phrases ("Real Answers. Natural Results.", "A Different Kind of Practice"). It is the direction for the rest of the site as pages get touched.
+
+- **One centerpiece.** The hero is built around a single drawing, "Find. Fix. Stabilize.": tangled lines swing outside a shaded functional range, then settle into one gold line inside it. It is inline SVG (a wide version and a phone version), drawn once on load and static for reduced motion. Don't add a second decorative element to the hero.
+- **Type.** Fraunces (headings, italic for emphasis) and Hanken Grotesk (text) on the home page. Playfair stays in the logo wordmark. Headings are sentence case.
+- **Section headers.** A small label on a 1px ink rule in the left column, the heading beside it. No gold rule under headings.
+- **Lists over cards.** Conditions, services and credentials are hairline-ruled lists, not card grids with icons.
+- **Buttons.** One filled pill button (ink) per section at most; secondary actions are underlined text links. Sentence case, no uppercase.
+- **Photos.** Each doctor's photo appears once on a page.
+- **Google reviews.** Reviews are shown as Google review cards (profile photo, Google "G", Google-yellow stars, "Read more") so they read as the real thing. Use only reviews visible on Google or in the Google widget on drtoddanderson.com, word for word. Google's colors are allowed inside these cards only.
+- **Phone.** Check at 390px in Safari: no fixed bar that covers text, and no clipped descenders on large headings.
